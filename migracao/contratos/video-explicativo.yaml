@@ -12,7 +12,7 @@ trigger:
   - vídeo explicativo
   - vídeo sobre X
   - mini tutorial em vídeo
-  - vídeo do INEMA
+  - vídeo do ARCKHé AI
   - do link ao vídeo / produz o vídeo
 nao_usar_quando:
   - reel/short vertical a partir de vídeo existente (→ reels)
@@ -25,7 +25,7 @@ input:
   duracao_alvo: default 60-120s
   variante: default narrado         # narrado | produtor | faceless | demo
   voz: default rachel (chatterbox)
-  cta: default INEMA.CLUB
+  cta: default ARCKHé AI.CLUB
 
 output:
   formato: mp4
@@ -34,12 +34,12 @@ output:
   extras: roteiro.md, narracao.wav, projeto HyperFrames
 
 tools:
-  - agent/tools/tts.py             # inemavox chatterbox
+  - agent/tools/tts.py             # arckhevox chatterbox
   - agent/tools/render_video.py    # npx hyperframes render --quality draft|high
   - agent/tools/validate_video.py
   - npx hyperframes lint / inspect --samples 16
   - flux2-klein                    # cenas ilustradas
-  - inemavox dlp                   # música/SFX
+  - arckhevox dlp                   # música/SFX
 
 acceptance:
   - roteiro com gancho, 1 tese, CTA final

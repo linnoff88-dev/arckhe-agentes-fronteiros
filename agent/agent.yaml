@@ -1,6 +1,6 @@
 # agent.yaml — equivalente ao agent.ts do eve (convenção; não é lido por runtime)
-name: inema-agent
-descricao: Agente generalista INEMA. Identifica intenção, escolhe skill, executa com tools, valida por contrato, aprende.
+name: arckhe-agent
+descricao: Agente generalista ARCKHé AI. Identifica intenção, escolhe skill, executa com tools, valida por contrato, aprende.
 modelo:
   padrao: claude-fable-5-1
   despacho: ver skill maestro-roteador (modelo + esforço por tarefa)

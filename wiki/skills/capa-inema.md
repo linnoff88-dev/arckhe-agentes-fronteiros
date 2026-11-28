@@ -1,14 +1,14 @@
 ---
 type: Skill
-title: capa-inema
-description: Gera a capa oficial INEMA (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia
+title: capa-arckhe
+description: Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia
   novo deve produzir a capa por…
-resource: file:///home/nmaldaner/.claude/skills/capa-inema/SKILL.md
+resource: file:///home/nmaldaner/.claude/skills/capa-arckhe/SKILL.md
 tags:
 - skill
 - imagens
 sources:
-- path: /home/nmaldaner/.claude/skills/capa-inema/SKILL.md
+- path: /home/nmaldaner/.claude/skills/capa-arckhe/SKILL.md
   author: human:nei
   last_modified: '2026-08-13'
 generated:
@@ -42,20 +42,20 @@ migracao:
   atualizado: '2026-09-14'
 ---
 
-# capa-inema
+# capa-arckhe
 
 ## Descrição (do SKILL.md)
 
-Gera a capa oficial INEMA (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia novo deve produzir a capa por aqui. Também roda em lote em vários repos.
+Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia novo deve produzir a capa por aqui. Também roda em lote em vários repos.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Gera a capa oficial INEMA (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb.… |
+| Tarefa | Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb.… |
 | Entradas (gatilhos) | — (extrair manualmente) |
 | Ferramentas citadas | flux, node, playwright, vercel |
-| Processo (cabeçalhos) | capa-inema → Quando usar → Dois layouts → Uso → Dependências (checar antes) → Rodar em lote → Padrão visual (não mudar sem pedir) |
+| Processo (cabeçalhos) | capa-arckhe → Quando usar → Dois layouts → Uso → Dependências (checar antes) → Rodar em lote → Padrão visual (não mudar sem pedir) |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: assets, node_modules · SKILL.md com 4,628 chars |

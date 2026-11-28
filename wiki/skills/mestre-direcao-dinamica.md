@@ -55,7 +55,7 @@ Mestre de Direção Dinâmica (MDD) — assunto vira pacote de direção para v�
 | Tarefa | Mestre de Direção Dinâmica (MDD) — assunto vira pacote de direção para vídeo gerado por IA: storyboard de painéis, bloqueios de estilo, faixa do diretor e prom… |
 | Entradas (gatilhos) | direção dinâmica, mdd, storyboard + prompt |
 | Ferramentas citadas | flux, kling, seedance, veo |
-| Processo (cabeçalhos) | Mestre de Direção Dinâmica (MDD) → A fórmula central → Fluxo de trabalho → Template de saída → 01 CARTÃO DO PROJETO → 02 PACOTE DE CENA → 03 BLOQUEIOS DE ESTILO → 04 STORYBOARD → 05 FAIXA DO DIRETOR → 06 PROMPT FINAL DE VÍDEO |
+| Processo (cabeçalhos) | Mestre de Direção Dinâmica (MDD) → A fórmula central → Fluxo de trabalho → Template de saída → 01 CARTãO DO PROJETO → 02 PACOTE DE CENA → 03 BLOQUEIOS DE ESTILO → 04 STORYBOARD → 05 FAIXA DO DIRETOR → 06 PROMPT FINAL DE VíDEO |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: references · SKILL.md com 6,433 chars |

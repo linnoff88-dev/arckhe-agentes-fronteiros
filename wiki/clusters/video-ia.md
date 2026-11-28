@@ -45,7 +45,7 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | [kling-3-0](../skills/kling-3-0.md) | Kling 3.0 video generation on RunComfy. Kling 3.0 (also called Kling V3.0) is Kuaishou Technology's third-gen… | 0 | github, kling |
 | [mestre-direcao-dinamica](../skills/mestre-direcao-dinamica.md) | Mestre de Direção Dinâmica (MDD) — assunto vira pacote de direção para vídeo gerado por IA: storyboard de pai… | 0 | flux, kling, seedance, veo |
 | [seedance-loop-prompt](../skills/seedance-loop-prompt.md) | Use when generating a Seedance 2 video prompt for a seamless looping background video. Trigger when the user… | 0 | seedance |
-| [ugc-seedance25](../skills/ugc-seedance25.md) | Anúncio UGC (creator falando pro celular, one-take 30 s, 9:16, 1080p) com Seedance 2.5 — brief do produto vir… | 0 | chatterbox, ffmpeg, flux, inemavox, magnific |
+| [ugc-seedance25](../skills/ugc-seedance25.md) | Anúncio UGC (creator falando pro celular, one-take 30 s, 9:16, 1080p) com Seedance 2.5 — brief do produto vir… | 0 | chatterbox, ffmpeg, flux, arckhevox, magnific |
 | [video-ia](../skills/video-ia.md) | Converte uma ideia de anúncio em vídeo gerado com IA, passo a passo: faz cinco perguntas, propõe dez conceito… | 0 | flux |
 | [video-plan-editor](../skills/video-plan-editor.md) | Cria um plano profissional de vídeo de ALTA PERFORMANCE a partir de um assunto ou link, usando uma base de co… | 0 | agent-browser, ffmpeg, flux, hyperframes, kling |
 

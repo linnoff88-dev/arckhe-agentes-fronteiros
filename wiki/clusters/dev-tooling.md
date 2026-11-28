@@ -54,7 +54,7 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | [mcp-builder](../skills/mcp-builder.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with extern… | 2 | github, mcp, node, python |
 | [media-use](../skills/media-use.md) | Agent Media OS, the single skill for every media need in a HyperFrames project. Resolve BGM, SFX, image, icon… | 30 | github, heygen, hyperframes, node, tts |
 | [polyskill](../skills/polyskill.md) | Cross-runtime skill optimizer. Use this skill when the user wants to package an Agent Skill so it runs in bot… | 0 | gemini, github, mcp, openai |
-| [roteiro](../skills/roteiro.md) | Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato inema… | 0 | pixflow, python |
+| [roteiro](../skills/roteiro.md) | Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato arckhe… | 0 | pixflow, python |
 | [silver-platter](../skills/silver-platter.md) | Interview a business owner about their day-to-day tools, build a tailored data map, render a Pantry → Prep →… | 2 | mcp, python, telegram |
 | [skill-creator](../skills/skill-creator.md) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to… | 10 | mcp, python |
 

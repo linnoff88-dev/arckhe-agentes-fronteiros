@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: formato-curso
-description: Template e padroes de design para criar paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para criar, editar ou revisar paginas HTML de curso — incluindo
+description: Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para criar, editar ou revisar paginas HTML de curso — incluindo
   index de trilhas, paginas d…
 resource: file:///home/nmaldaner/.claude/skills/formato-curso/SKILL.md
 tags:
@@ -43,16 +43,16 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Template e padroes de design para criar paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para criar, editar ou revisar paginas HTML de curso — incluindo index de trilhas, paginas de modulos, componentes como navegacao, cards, topicos expansiveis, modais e slides. Acione tambem quando o usuario mencionar trilhas, modulos, topicos, INEMA.CLUB, ou quando pedir para seguir o "formato de curso" ou "template de curso". Nao deixe de usar esta skill se o usuario mencionar qualquer coisa relacionada a paginas HTML de cursos ou ao projeto skillx.
+Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para criar, editar ou revisar paginas HTML de curso — incluindo index de trilhas, paginas de modulos, componentes como navegacao, cards, topicos expansiveis, modais e slides. Acione tambem quando o usuario mencionar trilhas, modulos, topicos, ARCKHé AI.CLUB, ou quando pedir para seguir o "formato de curso" ou "template de curso". Nao deixe de usar esta skill se o usuario mencionar qualquer coisa relacionada a paginas HTML de cursos ou ao projeto skillx.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Template e padroes de design para criar paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para criar, editar ou revisar p… |
+| Tarefa | Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para criar, editar ou revisar p… |
 | Entradas (gatilhos) | formato de curso, template de curso |
 | Ferramentas citadas | flux, node |
-| Processo (cabeçalhos) | Formato Curso - INEMA.CLUB → Referencias → Fluxo de Trabalho → 1. Entender o que sera criado → 2. Ler o MASTER_COMPLETO.md → 3. Criar a pagina seguindo os templates do MASTER → 4. Verificar com CHECKLIST_REVISAO.md → Imagens geradas com inemaimg (complementar) → Modelos e licenca (importante) → Como chamar |
+| Processo (cabeçalhos) | Formato Curso - ARCKHé AI.CLUB → Referencias → Fluxo de Trabalho → 1. Entender o que sera criado → 2. Ler o MASTER_COMPLETO.md → 3. Criar a pagina seguindo os templates do MASTER → 4. Verificar com CHECKLIST_REVISAO.md → Imagens geradas com arckheimg (complementar) → Modelos e licenca (importante) → Como chamar |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: references · SKILL.md com 12,573 chars |

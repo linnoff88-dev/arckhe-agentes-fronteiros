@@ -43,13 +43,13 @@ ESTAGIOS = [
 # ---------------------------------------------------------------------------
 CLUSTERS: list[dict] = [
     {"id": "reels", "titulo": "Reels / vídeo curto vertical",
-     "nomes": ["reel-edita-inema", "reel-edita-inematds", "forja-reel", "roteirista-inema", "talking-head-recut"],
+     "nomes": ["reel-edita-arckhe", "reel-edita-linnoff88-dev", "forja-reel", "roteirista-arckhe", "talking-head-recut"],
      "palavras": ["reel", "reels", "short", "shorts", "tiktok", "9:16", "vertical"]},
     {"id": "video-explicativo", "titulo": "Vídeo explicativo / narrado",
      "nomes": ["video-explicativo", "videoprodutor", "faceless-explainer", "video-demonstrativo", "product-launch-video", "pr-to-video"],
      "palavras": ["explicativo", "explainer", "narrad"]},
     {"id": "curso", "titulo": "Curso HTML (trilhas/módulos)",
-     "nomes": ["formato-curso", "formato-curso-v2", "formato-curso-v3", "formato-curso-v4", "formato-curso-v5", "revisar-curso", "videos-cursos-inema", "course-completer"],
+     "nomes": ["formato-curso", "formato-curso-v2", "formato-curso-v3", "formato-curso-v4", "formato-curso-v5", "revisar-curso", "videos-cursos-arckhe", "course-completer"],
      "palavras": ["curso", "trilha", "módulo", "modulo"]},
     {"id": "avatar", "titulo": "Avatar falante (HeyGen)",
      "nomes": ["avatar-heygen-nei", "heygen-cli", "heygen-mcp", "heygen-video-nei", "dublagem-compasso"],
@@ -64,10 +64,10 @@ CLUSTERS: list[dict] = [
      "nomes": ["video-ia", "kling-3-0", "seedance-loop-prompt", "ugc-seedance25", "mestre-direcao-dinamica", "video-plan-editor", "auditor-video-ia", "3d-animation-creator", "animation-designer"],
      "palavras": ["seedance", "kling", "veo", "gerador de vídeo", "vídeo por ia"]},
     {"id": "comfy", "titulo": "ComfyUI", "prefixos": ["comfy"], "palavras": ["comfyui", "comfy"]},
-    {"id": "inemaref", "titulo": "Séries / HQ / referências de personagem",
-     "prefixos": ["inemaref"], "palavras": ["quadrinho", "manga", "série", "serie", "hq"]},
+    {"id": "arckheref", "titulo": "Séries / HQ / referências de personagem",
+     "prefixos": ["arckheref"], "palavras": ["quadrinho", "manga", "série", "serie", "hq"]},
     {"id": "imagens", "titulo": "Geração/edição de imagens",
-     "nomes": ["imagens-agnes", "videos-agnes", "capa-inema", "generate", "algorithmic-art", "design-dna", "theme-factory", "brand-guidelines"],
+     "nomes": ["imagens-agnes", "videos-agnes", "capa-arckhe", "generate", "algorithmic-art", "design-dna", "theme-factory", "brand-guidelines"],
      "palavras": ["imagem", "imagens", "flux", "magnific"]},
     {"id": "printing-press", "titulo": "Printing Press (CLI a partir de API)", "prefixos": ["printing-press"]},
     {"id": "making-of", "titulo": "Making-of / simulações", "prefixos": ["making-of"]},
@@ -154,7 +154,7 @@ def ler_skill(dir_skill: Path) -> dict | None:
     corpo_l = corpo.lower()
     ferramentas = sorted({t for t in [
         "ffmpeg", "whisper", "groq", "hyperframes", "remotion", "comfyui", "pixflow", "heygen", "magnific",
-        "yt-dlp", "inemavox", "tts", "chatterbox", "flux", "kling", "seedance", "veo", "playwright",
+        "yt-dlp", "arckhevox", "tts", "chatterbox", "flux", "kling", "seedance", "veo", "playwright",
         "agent-browser", "supabase", "vercel", "github", "python", "node", "mcp", "telegram", "openai", "gemini",
     ] if t in corpo_l})
     # cabeçalhos do SKILL.md = mapa do processo

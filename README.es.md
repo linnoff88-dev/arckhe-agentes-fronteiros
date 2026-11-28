@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![agentes-fronteiros](guia/assets/banner.jpg)](https://inematds.github.io/agentes-fronteiros/guia/es/)
+[![agentes-fronteiros](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/agentes-fronteiros/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/agentes-fronteiros/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/agentes-fronteiros/guia/es/**
 
-Proyecto de **migración** del ecosistema INEMA de agentes especializados hacia
+Proyecto de **migración** del ecosistema ARCKHé AI de agentes especializados hacia
 **un agente generalista + skills con contrato + herramientas reutilizables +
 bucle de validación + base de conocimiento viva**.
 
@@ -27,7 +27,7 @@ agentes-fronteiros/
 ├── README.md · PLANO.md · ARQUITETURA.md · CLAUDE.md · FALHAS.md
 ├── agent/                 # estructura eve (convención)
 │   ├── agent.yaml         # modelo, esfuerzo, política de enrutamiento
-│   ├── instructions.md    # prompt siempre activo del agente generalista (INEMA AGENT)
+│   ├── instructions.md    # prompt siempre activo del agente generalista (ARCKHé AI AGENT)
 │   ├── skills/            # skills migradas (SKILL.md + references/ + scripts/ + contrato.yaml)
 │   ├── tools/             # herramientas reutilizables (ffmpeg, transcripción, renderizado, validación)
 │   ├── connections/ channels/ schedules/ subagents/ hooks/ lib/ sandbox/
@@ -56,7 +56,7 @@ agentes-fronteiros/
 Requisitos: **Python 3.11+** y **PyYAML**. No requiere compilación, base de datos ni framework.
 
 ```bash
-git clone https://github.com/inematds/agentes-fronteiros
+git clone https://github.com/linnoff88-dev/agentes-fronteiros
 cd agentes-fronteiros
 
 # PyYAML (único paquete fuera de la biblioteca estándar)
@@ -181,8 +181,8 @@ Etapas (los 9 pasos de la estrategia práctica del plan, compactados):
 
 El plan indica comenzar con 3 agentes. Los contratos piloto están en `migracao/contratos/`:
 
-- **reels** → cluster `reels` (`reel-edita-inema`, `reel-edita-inematds`, `forja-reel`, `roteirista-inema`)
+- **reels** → cluster `reels` (`reel-edita-arckhe`, `reel-edita-linnoff88-dev`, `forja-reel`, `roteirista-arckhe`)
 - **video-explicativo** → cluster `video-explicativo` (`video-explicativo`, `videoprodutor`, `faceless-explainer`)
-- **curso** → cluster `curso` (`formato-curso-v5`, `formato-curso-v2`, `revisar-curso`, `videos-cursos-inema`)
+- **curso** → cluster `curso` (`formato-curso-v5`, `formato-curso-v2`, `revisar-curso`, `videos-cursos-arckhe`)
 
 `cria-books`, citado en el plan, no existe como skill local: queda registrado como brecha.

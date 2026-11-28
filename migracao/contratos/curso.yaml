@@ -2,18 +2,18 @@ skill: curso
 versao: 0.1.0
 cluster: curso
 origem:
-  - formato-curso-v5        # público 40+ leigo, INEMA.PRO, página única (em uso)
+  - formato-curso-v5        # público 40+ leigo, ARCKHé AI.PRO, página única (em uso)
   - formato-curso-v2        # dark âmbar + camada de aprendizagem (em uso)
   - formato-curso / v3 / v4 # só manutenção de cursos antigos (não migrar; referenciar)
   - revisar-curso           # auditoria → vira o validador do loop
-  - videos-cursos-inema     # vídeos do curso (landing/trilha/aula) → variante opcional
+  - videos-cursos-arckhe     # vídeos do curso (landing/trilha/aula) → variante opcional
 
 trigger:
   - cria um curso
   - curso sobre X
   - trilha / módulos / aulas
   - formato de curso v5 / v2
-  - curso para leigos / curso 40+ / INEMA.PRO
+  - curso para leigos / curso 40+ / ARCKHé AI.PRO
 nao_usar_quando:
   - guia/landing de projeto (→ publicacao / projetos-landing-guia)
   - só revisar curso existente (usa o validador diretamente)
@@ -29,7 +29,7 @@ output:
   formato: html
   arquivos: index.html (trilha) + páginas de módulo (v2) ou página única (v5), self-contained
   destino: repo do curso (GitHub Pages) → depois atualiza-portal
-  extras: vídeos opcionais via videos-cursos-inema
+  extras: vídeos opcionais via videos-cursos-arckhe
 
 tools:
   - skill formato-curso-v5 | formato-curso-v2 (references de markup e design)

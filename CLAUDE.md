@@ -4,10 +4,10 @@
 Projeto de migração: agentes especializados → agente generalista + skills com contrato + tools + loop + wiki (OKF). Ler `README.md`, depois `PLANO.md` e `ARQUITETURA.md`.
 
 ## Conta git
-Repo da conta **inematds** → autor/committer `inematds <inematds@gmail.com>`.
+Repo da conta **linnoff88-dev** → autor/committer `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Wiki (`wiki/`) — regras de manutenção
-- É um bundle **OKF**: todo `.md` fora `index.md`/`log.md` é conceito e precisa de `type` no frontmatter. Convenções em `wiki/SCHEMA.md`.
+- é um bundle **OKF**: todo `.md` fora `index.md`/`log.md` é conceito e precisa de `type` no frontmatter. Convenções em `wiki/SCHEMA.md`.
 - Fonte bruta entra em `wiki/raw/AAAA-MM-DD-<slug>.md` e **não é editada**. O conceito curado aponta pra ela em `sources`.
 - Quem gera/edita um conceito preenche `generated: {by, at}`. Revisão humana entra em `verified`.
 - Fato desatualizado: marcar `status: deprecated` ou seção "Superado" — não apagar.

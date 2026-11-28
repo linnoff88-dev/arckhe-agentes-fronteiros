@@ -64,7 +64,7 @@ Audita prompts, gerações e anúncios criados com IA antes de gastar mais ou pu
 | Tarefa | Audita prompts, gerações e anúncios criados com IA antes de gastar mais ou publicar. Usar quando alguém disser "/auditor-video-ia", "revisa esse prompt", "audi… |
 | Entradas (gatilhos) | /auditor-video-ia, revisa esse prompt, audita esse vídeo, regenero?, dá pra consertar?, controle de qualidade, preflight, postflight, deriva de identidade, falha de mãos/lip-sync, confere o CTA/produto/claims |
 | Ferramentas citadas | python, seedance |
-| Processo (cabeçalhos) | /auditor-video-ia — Preflight, postflight e decisão → Entradas → Preflight → Postflight → Passo 1 — Reconstruir o contrato → Passo 2 — Preflight → Passo 3 — Postflight técnico → Arquivo → Imagem → Áudio |
+| Processo (cabeçalhos) | /auditor-video-ia — Preflight, postflight e decisão → Entradas → Preflight → Postflight → Passo 1 — Reconstruir o contrato → Passo 2 — Preflight → Passo 3 — Postflight técnico → Arquivo → Imagem → áudio |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: assets, references, scripts · SKILL.md com 6,063 chars |

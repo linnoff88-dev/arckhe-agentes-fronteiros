@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: generate
-description: Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, paga só quando o local não dá conta) e registrando o custo. NÃO use para editar vídeo
+description: Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, paga só quando o local não dá conta) e registrando o custo. NãO use para editar vídeo
   já gravado, curso, landing…
 resource: file:///home/nmaldaner/.claude/skills/generate/SKILL.md
 tags:
@@ -48,7 +48,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, paga só quando o local não dá conta) e registrando o custo. NÃO use para editar vídeo já gravado, curso, landing ou avatar HeyGen.
+Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, paga só quando o local não dá conta) e registrando o custo. NãO use para editar vídeo já gravado, curso, landing ou avatar HeyGen.
 
 ## Mapa (etapa 1 do plano)
 

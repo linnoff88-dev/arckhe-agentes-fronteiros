@@ -39,7 +39,7 @@ skill:
   ferramentas:
   - ffmpeg
   - flux
-  - inemavox
+  - arckhevox
   - node
   - pixflow
   - python
@@ -70,7 +70,7 @@ historia.json (do skill roteiro) vira FILME narrado em parallax 2.5D no pixflow 
 |---|---|
 | Tarefa | historia.json (do skill roteiro) vira FILME narrado em parallax 2.5D no pixflow — camera por emocao, musica e SFX, sem IA de video. Gatilho: "faz o filme", "re… |
 | Entradas (gatilhos) | faz o filme, renderiza o filme |
-| Ferramentas citadas | ffmpeg, flux, inemavox, node, pixflow, python, telegram, tts, yt-dlp |
+| Ferramentas citadas | ffmpeg, flux, arckhevox, node, pixflow, python, telegram, tts, yt-dlp |
 | Processo (cabeçalhos) | filme → Pré-requisitos (sondar antes) → Fluxo → Regras de direção (resumo — detalhe em knowledge/direcao.md) → Roadmap → Exemplo completo |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |

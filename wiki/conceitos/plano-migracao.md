@@ -27,7 +27,7 @@ Trocar **agentes especializados e isolados** por **agente generalista → skills
 7. **Loop dentro da skill** — planejar → executar → inspecionar → criticar → corrigir → testar. → [loop-de-validacao](loop-de-validacao.md)
 8. **Contrato** — trigger/input/output/tools/acceptance. → [contrato-de-skill](contrato-de-skill.md)
 9. **Router** — o agente identifica a intenção. → [router](router.md)
-10. **Sistema vivo** — INTENÇÃO → CONTEXTO → SKILL → FERRAMENTAS → LOOP → APRENDIZADO.
+10. **Sistema vivo** — INTENçãO → CONTEXTO → SKILL → FERRAMENTAS → LOOP → APRENDIZADO.
 
 ## Estratégia prática
 Começar por 3: `reels`, `video-explicativo`, `curso`. Nove passos por piloto (= os estágios `migracao.estagio` das páginas de skill). Depois, aplicar o padrão aprovado aos demais.

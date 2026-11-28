@@ -36,7 +36,7 @@ skill:
   ferramentas:
   - chatterbox
   - ffmpeg
-  - inemavox
+  - arckhevox
   - python
   - whisper
   gatilhos: []
@@ -61,7 +61,7 @@ _sem descrição_
 |---|---|
 | Tarefa | — |
 | Entradas (gatilhos) | — (extrair manualmente) |
-| Ferramentas citadas | chatterbox, ffmpeg, inemavox, python, whisper |
+| Ferramentas citadas | chatterbox, ffmpeg, arckhevox, python, whisper |
 | Processo (cabeçalhos) | /anuncio-edita — Pós-produção de anúncios gerados com IA → A doutrina, antes do pipeline → Ferramentas (uma só fonte de verdade) → F0 · Ingestão e diagnóstico → F1 · Montagem (só se chegam módulos soltos) → F2 · Pista de voz → F3 · Legendas (sempre, e sóbrias) → 1. Transcript word-level do master de áudio + correção de jargão → 2. Páginas sóbrias → 3. Queimar: via libass (ass=) ou via overlay-fallback (ver README dele) |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |

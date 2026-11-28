@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: videoprodutor
-description: O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium INEMA.CLUB, tudo local. Use quando o
+description: O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHé AI.CLUB, tudo local. Use quando o
   usuário der um link/assunto/f…
 resource: file:///home/nmaldaner/.claude/skills/videoprodutor/SKILL.md
 tags:
@@ -55,13 +55,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium INEMA.CLUB, tudo local. Use quando o usuário der um link/assunto/fonte e quiser o VÍDEO PROFISSIONAL completo (propaganda ou explicativo) saindo de uma vez — não só roteiro, não só imagem, não só prompt. Acione para "produz o vídeo", "do link ao vídeo", "vídeo profissional disso", "monta o vídeo inteiro", "fábrica de vídeo".
+O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHé AI.CLUB, tudo local. Use quando o usuário der um link/assunto/fonte e quiser o VíDEO PROFISSIONAL completo (propaganda ou explicativo) saindo de uma vez — não só roteiro, não só imagem, não só prompt. Acione para "produz o vídeo", "do link ao vídeo", "vídeo profissional disso", "monta o vídeo inteiro", "fábrica de vídeo".
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium INEMA.… |
+| Tarefa | O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHé AI.… |
 | Entradas (gatilhos) | produz o vídeo, do link ao vídeo, vídeo profissional disso, monta o vídeo inteiro, fábrica de vídeo |
 | Ferramentas citadas | ffmpeg, flux, hyperframes, node, python, tts |
 | Processo (cabeçalhos) | videoprodutor (o Produtor) → As 3 camadas (o que faz um vídeo "profissional", não slideshow) → Linha de montagem (sempre nesta ordem) → Pré-flight (checar dependências) → Regras de ouro (não-negociáveis) → Como usar (resumo) → Scripts (molde testado — caso Hormozi) → Referências |

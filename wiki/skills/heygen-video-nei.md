@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: heygen-video-nei
-description: Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "INEMA TIME" e motor Avatar III. Use quando o Nei pedir "cria um vídeo
+description: Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "ARCKHé AI TIME" e motor Avatar III. Use quando o Nei pedir "cria um vídeo
   na HeyGen", "vídeo de teste",…
 resource: file:///home/nmaldaner/.claude/skills/heygen-video-nei/SKILL.md
 tags:
@@ -27,7 +27,7 @@ skill:
   - heygen
   gatilhos:
   - Nei Maldaner
-  - INEMA TIME
+  - ARCKHé AI TIME
   - cria um vídeo na HeyGen
   - vídeo de teste
   - gera vídeo com meu avatar
@@ -44,14 +44,14 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "INEMA TIME" e motor Avatar III. Use quando o Nei pedir "cria um vídeo na HeyGen", "vídeo de teste", "gera vídeo com meu avatar" ou similar.
+Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "ARCKHé AI TIME" e motor Avatar III. Use quando o Nei pedir "cria um vídeo na HeyGen", "vídeo de teste", "gera vídeo com meu avatar" ou similar.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "INEMA TIME" e motor Avatar III. Use quan… |
-| Entradas (gatilhos) | Nei Maldaner, INEMA TIME, cria um vídeo na HeyGen, vídeo de teste, gera vídeo com meu avatar |
+| Tarefa | Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "ARCKHé AI TIME" e motor Avatar III. Use quan… |
+| Entradas (gatilhos) | Nei Maldaner, ARCKHé AI TIME, cria um vídeo na HeyGen, vídeo de teste, gera vídeo com meu avatar |
 | Ferramentas citadas | heygen |
 | Processo (cabeçalhos) | Criar vídeo HeyGen com avatar Nei → Padrões (salvo indicação contrária do usuário) → Pré-requisitos críticos (lições aprendidas) → Passo a passo → Regras |
 | Saída | _preencher no mapeamento_ |

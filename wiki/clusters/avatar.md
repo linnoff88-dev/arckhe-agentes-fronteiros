@@ -32,9 +32,9 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | Skill | Descrição | Scripts | Ferramentas |
 |---|---|---|---|
 | [avatar-heygen-nei](../skills/avatar-heygen-nei.md) | Gera vídeo do avatar falante do Nei no HeyGen escolhendo entre os LOOKS/personagens dele (velho, beje, frio,… | 0 | heygen, mcp, node |
-| [dublagem-compasso](../skills/dublagem-compasso.md) | Redubla um vídeo de personagem falando (Kling, Veo, Seedance) com voz clonada local, alinhando a fala nas bat… | 0 | chatterbox, ffmpeg, inemavox, kling, python |
+| [dublagem-compasso](../skills/dublagem-compasso.md) | Redubla um vídeo de personagem falando (Kling, Veo, Seedance) com voz clonada local, alinhando a fala nas bat… | 0 | chatterbox, ffmpeg, arckhevox, kling, python |
 | [heygen-cli](../skills/heygen-cli.md) | Roteiro de texto vira vídeo de AVATAR FALANTE no HeyGen (via API key), MP4 entregue no Telegram. Também lista… | 1 | flux, heygen, mcp, node, telegram |
-| [heygen-mcp](../skills/heygen-mcp.md) | Vídeo de avatar falante no HeyGen gastando os CRÉDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho:… | 1 | heygen, mcp, node, telegram |
+| [heygen-mcp](../skills/heygen-mcp.md) | Vídeo de avatar falante no HeyGen gastando os CRéDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho:… | 1 | heygen, mcp, node, telegram |
 | [heygen-video-nei](../skills/heygen-video-nei.md) | Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldan… | 0 | heygen |
 
 ## Repetição detectada (etapa 4 — candidatas a `agent/tools/`)

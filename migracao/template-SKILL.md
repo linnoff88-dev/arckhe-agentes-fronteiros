@@ -1,7 +1,7 @@
 ---
 name: <nome>
 version: 0.1.0
-description: <o que faz> + Use quando <frases do usuário, entre aspas>. NÃO use para <cluster vizinho>.
+description: <o que faz> + Use quando <frases do usuário, entre aspas>. NãO use para <cluster vizinho>.
 ---
 
 # <Nome da skill>

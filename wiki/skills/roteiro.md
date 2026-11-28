@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: roteiro
-description: Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato inemafilme.historia/v1), com promessa central, ganchos e arco. Agnostico de render —
+description: Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato arckhefilme.historia/v1), com promessa central, ganchos e arco. Agnostico de render —
   NAO renderiza video (quem rend…
 resource: file:///home/nmaldaner/.claude/skills/roteiro/SKILL.md
 tags:
@@ -41,13 +41,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato inemafilme.historia/v1), com promessa central, ganchos e arco. Agnostico de render — NAO renderiza video (quem renderiza e o skill filme ou o inemaref).
+Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato arckhefilme.historia/v1), com promessa central, ganchos e arco. Agnostico de render — NAO renderiza video (quem renderiza e o skill filme ou o arckheref).
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato inemafilme.historia/v1), com promessa central, ganchos… |
+| Tarefa | Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato arckhefilme.historia/v1), com promessa central, ganchos… |
 | Entradas (gatilhos) | — (extrair manualmente) |
 | Ferramentas citadas | pixflow, python |
 | Processo (cabeçalhos) | roteiro → Entrada (três modos) → Como escrever (você, o agente) → Compilar e validar (sempre) → Saída |

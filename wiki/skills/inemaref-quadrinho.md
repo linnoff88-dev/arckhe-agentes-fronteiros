@@ -1,14 +1,14 @@
 ---
 type: Skill
-title: inemaref-quadrinho
+title: arckheref-quadrinho
 description: Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, da referencia.json de um personagem do folder). Gera 6 quadros textless (estilo manga p&b) e poe narracao, baloes
   de fala e SFX como camada…
-resource: file:///home/nmaldaner/.claude/skills/inemaref-quadrinho/SKILL.md
+resource: file:///home/nmaldaner/.claude/skills/arckheref-quadrinho/SKILL.md
 tags:
 - skill
-- inemaref
+- arckheref
 sources:
-- path: /home/nmaldaner/.claude/skills/inemaref-quadrinho/SKILL.md
+- path: /home/nmaldaner/.claude/skills/arckheref-quadrinho/SKILL.md
   author: human:nei
   last_modified: '2026-08-13'
 generated:
@@ -16,7 +16,7 @@ generated:
   at: '2026-09-14T17:24:22Z'
 status: draft
 related:
-- clusters/inemaref
+- clusters/arckheref
 skill:
   versao: ''
   invocacao_pelo_modelo: true
@@ -45,13 +45,13 @@ skill:
   tamanho_skill_md: 4158
 migracao:
   estagio: inventariado
-  cluster: inemaref
+  cluster: arckheref
   destino: ''
   notas: ''
   atualizado: '2026-09-14'
 ---
 
-# inemaref-quadrinho
+# arckheref-quadrinho
 
 ## Descrição (do SKILL.md)
 
@@ -64,7 +64,7 @@ Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, 
 | Tarefa | Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, da referencia.json de um personagem do folder). Gera 6 quadros textless (estilo… |
 | Entradas (gatilhos) | fazer quadrinho, pagina de manga, transformar a historia em HQ, quadrinizar, comic page |
 | Ferramentas citadas | flux, python |
-| Processo (cabeçalhos) | Skill: quadrinho — pagina de HQ/manga (passo 2 do inemaref) → Entrada → Passos → Modelos de pagina → Arte / motor → Moldura, kicker e saidas → Help |
+| Processo (cabeçalhos) | Skill: quadrinho — pagina de HQ/manga (passo 2 do arckheref) → Entrada → Passos → Modelos de pagina → Arte / motor → Moldura, kicker e saidas → Help |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: scripts, templates, tests · SKILL.md com 4,158 chars |
@@ -81,7 +81,7 @@ Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, 
 
 ## Cluster
 
-[inemaref](../clusters/inemaref.md)
+[arckheref](../clusters/arckheref.md)
 
 ## Notas de migração
 

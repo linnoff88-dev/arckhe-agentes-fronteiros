@@ -2,10 +2,10 @@ skill: reels
 versao: 0.1.0
 cluster: reels
 origem:
-  - reel-edita-inema        # reel empilhado 9:16 em 3 faixas (topo/avatar/base), dark âmbar
-  - reel-edita-inematds     # vídeo bruto vertical → reel cortado (PiP, B-roll, texto, SFX)
+  - reel-edita-arckhe        # reel empilhado 9:16 em 3 faixas (topo/avatar/base), dark âmbar
+  - reel-edita-linnoff88-dev     # vídeo bruto vertical → reel cortado (PiP, B-roll, texto, SFX)
   - forja-reel              # meta-skill: gera uma reel-edita própria (vira reference "estilo")
-  - roteirista-inema        # ideia bruta → roteiro de Reels (gancho 3 s, uma tese, CTA)
+  - roteirista-arckhe        # ideia bruta → roteiro de Reels (gancho 3 s, uma tese, CTA)
 
 trigger:
   - faz o reel disso
@@ -21,11 +21,11 @@ nao_usar_quando:
 
 input:
   fonte: obrigatório          # texto | url | mp4 16:9 de avatar | mp4 vertical bruto
-  modo: default auto          # empilhado-inema | talking-head-inematds | roteiro
+  modo: default auto          # empilhado-arckhe | talking-head-linnoff88-dev | roteiro
   tema: opcional
   publico: opcional
   duracao: default 30-60s
-  cta: default INEMA.CLUB
+  cta: default ARCKHé AI.CLUB
 
 output:
   formato: mp4
@@ -36,13 +36,13 @@ output:
   extras: capa.png (opcional), roteiro.md (modo roteiro)
 
 tools:
-  - agent/tools/transcribe.py      # Groq word-level (hoje em reel-edita-inema/scripts + inemavox)
-  - agent/tools/download_video.py  # inemavox baixar_v1
+  - agent/tools/transcribe.py      # Groq word-level (hoje em reel-edita-arckhe/scripts + arckhevox)
+  - agent/tools/download_video.py  # arckhevox baixar_v1
   - agent/tools/render_video.py    # ffmpeg/HyperFrames
   - agent/tools/validate_video.py
   - flux2-klein                    # imagens de topo/B-roll
-  - inemavox tts (chatterbox/rachel)
-  - inemavox dlp                   # música e SFX
+  - arckhevox tts (chatterbox/rachel)
+  - arckhevox dlp                   # música e SFX
 
 acceptance:
   - gancho nos primeiros 3 s (texto ou fala)
@@ -61,4 +61,4 @@ loop:
 
 aprendizado:
   falhas: FALHAS.md
-  wiki: wiki/skills/reel-edita-inema.md
+  wiki: wiki/skills/reel-edita-arckhe.md

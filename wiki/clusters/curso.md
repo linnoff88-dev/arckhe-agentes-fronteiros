@@ -17,7 +17,7 @@ related:
 - skills/formato-curso-v4
 - skills/formato-curso-v5
 - skills/revisar-curso
-- skills/videos-cursos-inema
+- skills/videos-cursos-arckhe
 cluster:
   id: curso
   membros:
@@ -28,7 +28,7 @@ cluster:
   - formato-curso-v4
   - formato-curso-v5
   - revisar-curso
-  - videos-cursos-inema
+  - videos-cursos-arckhe
 ---
 
 # Cluster: Curso HTML (trilhas/módulos)
@@ -38,13 +38,13 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | Skill | Descrição | Scripts | Ferramentas |
 |---|---|---|---|
 | [course-completer](../skills/course-completer.md) | Complete Skilljar course lessons and quizzes. Use when user says "complete this lesson", "mark as complete",… | 0 | mcp |
-| [formato-curso](../skills/formato-curso.md) | Template e padroes de design para criar paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE q… | 0 | flux, node |
-| [formato-curso-v2](../skills/formato-curso-v2.md) | Template e padroes de design para criar paginas HTML de cursos no formato INEMA.CLUB COM camada de aprendizag… | 1 | flux, hyperframes, node |
-| [formato-curso-v3](../skills/formato-curso-v3.md) | curso INEMA v3 — pagina de LEITURA editorial, papel quente + serif + 1 acento azul-ardosia, profundidade na M… | 1 | flux, node |
-| [formato-curso-v4](../skills/formato-curso-v4.md) | curso INEMA v4 — PÁGINA ÚNICA (trilha + aulas como views, roteamento por hash), dark editorial COM movimento… | 1 | github, node |
-| [formato-curso-v5](../skills/formato-curso-v5.md) | curso INEMA v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLIC… | 1 | node |
-| [revisar-curso](../skills/revisar-curso.md) | Audita e corrige paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para… | 0 | flux |
-| [videos-cursos-inema](../skills/videos-cursos-inema.md) | Gera os vídeos de um curso INEMA a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por… | 7 | chatterbox, ffmpeg, flux, github, hyperframes |
+| [formato-curso](../skills/formato-curso.md) | Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE q… | 0 | flux, node |
+| [formato-curso-v2](../skills/formato-curso-v2.md) | Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB COM camada de aprendizag… | 1 | flux, hyperframes, node |
+| [formato-curso-v3](../skills/formato-curso-v3.md) | curso ARCKHé AI v3 — pagina de LEITURA editorial, papel quente + serif + 1 acento azul-ardosia, profundidade na M… | 1 | flux, node |
+| [formato-curso-v4](../skills/formato-curso-v4.md) | curso ARCKHé AI v4 — PáGINA ÚNICA (trilha + aulas como views, roteamento por hash), dark editorial COM movimento… | 1 | github, node |
+| [formato-curso-v5](../skills/formato-curso-v5.md) | curso ARCKHé AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLIC… | 1 | node |
+| [revisar-curso](../skills/revisar-curso.md) | Audita e corrige paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para… | 0 | flux |
+| [videos-cursos-arckhe](../skills/videos-cursos-arckhe.md) | Gera os vídeos de um curso ARCKHé AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por… | 7 | chatterbox, ffmpeg, flux, github, hyperframes |
 
 ## Repetição detectada (etapa 4 — candidatas a `agent/tools/`)
 

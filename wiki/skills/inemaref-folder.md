@@ -1,14 +1,14 @@
 ---
 type: Skill
-title: inemaref-folder
+title: arckheref-folder
 description: Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (pessoa real) ou de um TEXTO (descricao/historia). Saida = pagina editorial (folder.png) + folder.html editavel
   + assets/ (imagens cruas) +…
-resource: file:///home/nmaldaner/.claude/skills/inemaref-folder/SKILL.md
+resource: file:///home/nmaldaner/.claude/skills/arckheref-folder/SKILL.md
 tags:
 - skill
-- inemaref
+- arckheref
 sources:
-- path: /home/nmaldaner/.claude/skills/inemaref-folder/SKILL.md
+- path: /home/nmaldaner/.claude/skills/arckheref-folder/SKILL.md
   author: human:nei
   last_modified: '2026-06-11'
 generated:
@@ -16,7 +16,7 @@ generated:
   at: '2026-09-14T17:24:22Z'
 status: draft
 related:
-- clusters/inemaref
+- clusters/arckheref
 skill:
   versao: ''
   invocacao_pelo_modelo: true
@@ -55,17 +55,17 @@ skill:
   tamanho_skill_md: 3621
 migracao:
   estagio: inventariado
-  cluster: inemaref
+  cluster: arckheref
   destino: ''
   notas: ''
   atualizado: '2026-09-14'
 ---
 
-# inemaref-folder
+# arckheref-folder
 
 ## Descrição (do SKILL.md)
 
-Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (pessoa real) ou de um TEXTO (descricao/historia). Saida = pagina editorial (folder.png) + folder.html editavel + assets/ (imagens cruas) + referencia.json travado. Use quando o usuario quiser "criar referencia", "ficha de personagem", "model sheet", "folder do personagem", ou der uma foto/historia e pedir a pagina de referencia do inemaref. Dois layouts (editorial-revista, dossie) x duas artes (foto, cartoon), combinaveis.
+Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (pessoa real) ou de um TEXTO (descricao/historia). Saida = pagina editorial (folder.png) + folder.html editavel + assets/ (imagens cruas) + referencia.json travado. Use quando o usuario quiser "criar referencia", "ficha de personagem", "model sheet", "folder do personagem", ou der uma foto/historia e pedir a pagina de referencia do arckheref. Dois layouts (editorial-revista, dossie) x duas artes (foto, cartoon), combinaveis.
 
 ## Mapa (etapa 1 do plano)
 
@@ -74,7 +74,7 @@ Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (
 | Tarefa | Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (pessoa real) ou de um TEXTO (descricao/historia). Saida = pagina editorial (fol… |
 | Entradas (gatilhos) | criar referencia, ficha de personagem, model sheet, folder do personagem |
 | Ferramentas citadas | flux, python |
-| Processo (cabeçalhos) | Skill: folder — ficha de referencia (passo 0 do inemaref) → Entrada → Passos → Estilos → Motor de imagem → Help |
+| Processo (cabeçalhos) | Skill: folder — ficha de referencia (passo 0 do arckheref) → Entrada → Passos → Estilos → Motor de imagem → Help |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: scripts, templates, tests · SKILL.md com 3,621 chars |
@@ -102,7 +102,7 @@ Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (
 
 ## Cluster
 
-[inemaref](../clusters/inemaref.md)
+[arckheref](../clusters/arckheref.md)
 
 ## Notas de migração
 

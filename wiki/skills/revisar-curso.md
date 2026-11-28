@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: revisar-curso
-description: Audita e corrige paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou validar um curso existente. Acione quando o usuario
+description: Audita e corrige paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou validar um curso existente. Acione quando o usuario
   mencionar "revisar curso", "c…
 resource: file:///home/nmaldaner/.claude/skills/revisar-curso/SKILL.md
 tags:
@@ -43,16 +43,16 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Audita e corrige paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou validar um curso existente. Acione quando o usuario mencionar "revisar curso", "checar paginas", "verificar consistencia", "auditar trilhas" ou qualquer pedido de revisao de qualidade em paginas HTML de curso. NAO use para criar paginas novas (use formato-curso para isso).
+Audita e corrige paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou validar um curso existente. Acione quando o usuario mencionar "revisar curso", "checar paginas", "verificar consistencia", "auditar trilhas" ou qualquer pedido de revisao de qualidade em paginas HTML de curso. NAO use para criar paginas novas (use formato-curso para isso).
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Audita e corrige paginas HTML de cursos no formato INEMA.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou validar um curso exis… |
+| Tarefa | Audita e corrige paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou validar um curso exis… |
 | Entradas (gatilhos) | revisar curso, checar paginas, verificar consistencia, auditar trilhas |
 | Ferramentas citadas | flux |
-| Processo (cabeçalhos) | Revisar Curso - Auditoria INEMA.CLUB → Fluxo de Execucao → Etapa 1 - Inventario → Etapa 2 - Consistencia de Navegacao → Etapa 3 - Sistema de Cores → Etapa 4 - Light Mode (CRITICO) → Etapa 5 - Conteudo e Componentes → Etapa 6 - Profundidade dos Modulos (CRITICO) → Etapa 7 - Relatorio → Comandos de busca uteis para a auditoria |
+| Processo (cabeçalhos) | Revisar Curso - Auditoria ARCKHé AI.CLUB → Fluxo de Execucao → Etapa 1 - Inventario → Etapa 2 - Consistencia de Navegacao → Etapa 3 - Sistema de Cores → Etapa 4 - Light Mode (CRITICO) → Etapa 5 - Conteudo e Componentes → Etapa 6 - Profundidade dos Modulos (CRITICO) → Etapa 7 - Relatorio → Comandos de busca uteis para a auditoria |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: nenhuma · SKILL.md com 10,689 chars |

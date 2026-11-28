@@ -11,7 +11,7 @@ A lógica muda de **agentes especializados e isolados** para:
 
 **agente generalista → skills especializadas → ferramentas reutilizáveis → loops de verificação → aprendizado contínuo**
 
-Fórmula resumida: **INTENÇÃO → CONTEXTO → SKILL → FERRAMENTAS → LOOP → APRENDIZADO**
+Fórmula resumida: **INTENçãO → CONTEXTO → SKILL → FERRAMENTAS → LOOP → APRENDIZADO**
 
 ## As 10 etapas e o que produzem aqui
 
@@ -46,7 +46,7 @@ Os estágios acima são exatamente os valores do campo `migracao.estagio` no fro
 ## Ordem sugerida depois dos pilotos
 
 1. Clusters com mais sobreposição primeiro (ver `wiki/clusters/`): onde 3+ skills disputam a mesma intenção, o ganho de consolidar é maior.
-2. Famílias com prefixo (`comfy-*`, `hyperframes-*`, `printing-press-*`, `inemaref-*`): viram **uma** skill com `references/` por subtema, ou permanecem como sub-skills de uma skill-mãe.
+2. Famílias com prefixo (`comfy-*`, `hyperframes-*`, `printing-press-*`, `arckheref-*`): viram **uma** skill com `references/` por subtema, ou permanecem como sub-skills de uma skill-mãe.
 3. Skills utilitárias (clima, design-dna, theme-factory…): ficam como estão, só ganham contrato.
 4. Agentes do Conselho (`mestre-do-conselho` + 3 membros): permanecem como subagentes (`agent/subagents/`), pois precisam de contexto isolado por desenho.
 

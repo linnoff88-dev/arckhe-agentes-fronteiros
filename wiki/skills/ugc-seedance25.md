@@ -28,7 +28,7 @@ skill:
   - chatterbox
   - ffmpeg
   - flux
-  - inemavox
+  - arckhevox
   - magnific
   - seedance
   gatilhos:
@@ -59,7 +59,7 @@ Anúncio UGC (creator falando pro celular, one-take 30 s, 9:16, 1080p) com Seeda
 |---|---|
 | Tarefa | Anúncio UGC (creator falando pro celular, one-take 30 s, 9:16, 1080p) com Seedance 2.5 — brief do produto vira 3 prompts prontos (produto, creator, vídeo) na r… |
 | Entradas (gatilhos) | Seedance 2.5 UGC Ads, anúncio ugc, ugc ad, ad estilo creator, vídeo de produto falando pro celular, seedance ugc |
-| Ferramentas citadas | chatterbox, ffmpeg, flux, inemavox, magnific, seedance |
+| Ferramentas citadas | chatterbox, ffmpeg, flux, arckhevox, magnific, seedance |
 | Processo (cabeçalhos) | /ugc-seedance25 — anúncio UGC one-take com Seedance 2.5 → 1 · Brief (uma rodada de perguntas, em texto livre) → 2 · Escrever os 3 prompts → 3 · Entregar o brief (sempre) → 4 · Executar na Magnific (só se pedido) → 5 · QA em frames (sempre que houver um vídeo) → contact sheet 3x3 (um frame a cada ~3,3 s de um vídeo de 30 s) → rótulo espelhado? corrige o clipe inteiro → O que não fazer |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |

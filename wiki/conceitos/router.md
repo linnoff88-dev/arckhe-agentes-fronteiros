@@ -25,4 +25,4 @@ PEDIDO → ROUTER → qual intenção? → cluster → skill → contrato → lo
 O router do agente base absorve os dois: primeiro **intenção → cluster** (tabela em `agent/instructions.md`), depois delega a escolha fina de ferramenta ao `diretor-ecossistema` quando o cluster é vídeo, e a escolha de modelo/esforço ao `maestro-roteador` quando vai despachar subagente.
 
 ## Regra para descrições de skill
-A `description` do SKILL.md é a chave de roteamento. Formato: **o que faz + quando disparar (frases do usuário) + quando NÃO usar**. Skills que hoje competem pelo mesmo gatilho (ver `wiki/clusters/`) ou se fundem ou ganham `disable-model-invocation: true` (como já foi feito com `formato-curso-*`).
+A `description` do SKILL.md é a chave de roteamento. Formato: **o que faz + quando disparar (frases do usuário) + quando NãO usar**. Skills que hoje competem pelo mesmo gatilho (ver `wiki/clusters/`) ou se fundem ou ganham `disable-model-invocation: true` (como já foi feito com `formato-curso-*`).

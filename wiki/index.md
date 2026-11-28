@@ -9,4 +9,4 @@ Bundle OKF. Comece por [SCHEMA.md](SCHEMA.md).
 - [raw/](raw/) — fontes brutas (não editar)
 - [log.md](log.md) — histórico
 
-Pastas em skills sem `SKILL.md` (ignoradas): inemaref-referencias
+Pastas em skills sem `SKILL.md` (ignoradas): arckheref-referencias

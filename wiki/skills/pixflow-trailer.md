@@ -37,7 +37,7 @@ skill:
   ferramentas:
   - ffmpeg
   - flux
-  - inemavox
+  - arckhevox
   - node
   - pixflow
   - tts
@@ -63,7 +63,7 @@ Decupagem (lista de shots com câmera e mood) vira TRAILER narrado com música e
 |---|---|
 | Tarefa | Decupagem (lista de shots com câmera e mood) vira TRAILER narrado com música e SFX, sem IA de vídeo. Gera as imagens, mapeia cada shot para os primitivos de câ… |
 | Entradas (gatilhos) | — (extrair manualmente) |
-| Ferramentas citadas | ffmpeg, flux, inemavox, node, pixflow, tts |
+| Ferramentas citadas | ffmpeg, flux, arckhevox, node, pixflow, tts |
 | Processo (cabeçalhos) | pixflow-trailer → Quando usar → Pré-requisitos → Fluxo (o que fazer) → Princípio de eficiência → Limites herdados do motor (citar ao usuário quando relevante) → Exemplo completo |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |

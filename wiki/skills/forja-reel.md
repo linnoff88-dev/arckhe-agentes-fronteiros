@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: forja-reel
-description: 'META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dentro. NÃO edita um vídeo específico — quem edita é
+description: 'META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dentro. NãO edita um vídeo específico — quem edita é
   a skill que ESTA gera.'
 resource: file:///home/nmaldaner/.claude/skills/forja-reel/SKILL.md
 tags:
@@ -56,13 +56,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dentro. NÃO edita um vídeo específico — quem edita é a skill que ESTA gera.
+META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dentro. NãO edita um vídeo específico — quem edita é a skill que ESTA gera.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dentro. NÃO edita um víd… |
+| Tarefa | META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dentro. NãO edita um víd… |
 | Entradas (gatilhos) | /reel-edita |
 | Ferramentas citadas | ffmpeg, flux, groq, hyperframes, node, python, whisper |
 | Processo (cabeçalhos) | /forja-reel — Cria O SEU próprio editor de reels (meta-skill) → O que a pessoa precisa (resumo honesto antes de começar) → Fluxo (4 fases, em ordem) → FASE A — ENTREVISTA · `references/01-entrevista.md` → FASE B — DIAGNÓSTICO DE AMBIENTE · `references/02-diagnostico-de-ambiente.md` → FASE C — GERAR A SKILL · `references/03-geracao.md` + `references/04-modelo-skill-filha.md` → FASE D — ESTREIA → Regras que não se negociam |

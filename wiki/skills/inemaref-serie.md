@@ -1,14 +1,14 @@
 ---
 type: Skill
-title: inemaref-serie
+title: arckheref-serie
 description: Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, protagonista com folder, elenco, estilo, outline de episodios), e apos aprovacao gera todos os EPISODIOS e suas
   paginas em texto / HQ / video,…
-resource: file:///home/nmaldaner/.claude/skills/inemaref-serie/SKILL.md
+resource: file:///home/nmaldaner/.claude/skills/arckheref-serie/SKILL.md
 tags:
 - skill
-- inemaref
+- arckheref
 sources:
-- path: /home/nmaldaner/.claude/skills/inemaref-serie/SKILL.md
+- path: /home/nmaldaner/.claude/skills/arckheref-serie/SKILL.md
   author: human:nei
   last_modified: '2026-06-28'
 generated:
@@ -16,7 +16,7 @@ generated:
   at: '2026-09-14T17:24:22Z'
 status: draft
 related:
-- clusters/inemaref
+- clusters/arckheref
 skill:
   versao: ''
   invocacao_pelo_modelo: true
@@ -50,7 +50,7 @@ skill:
   - tests/test_runner.py
   ferramentas:
   - ffmpeg
-  - inemavox
+  - arckhevox
   - pixflow
   - python
   - tts
@@ -63,17 +63,17 @@ skill:
   tamanho_skill_md: 9528
 migracao:
   estagio: inventariado
-  cluster: inemaref
+  cluster: arckheref
   destino: ''
   notas: ''
   atualizado: '2026-09-14'
 ---
 
-# inemaref-serie
+# arckheref-serie
 
 ## Descrição (do SKILL.md)
 
-Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, protagonista com folder, elenco, estilo, outline de episodios), e apos aprovacao gera todos os EPISODIOS e suas paginas em texto / HQ / video, reusando folder, quadrinho e motioncomic, largando os arquivos nomeados + manifesto.json numa pasta de destino. Use quando o usuario quiser "criar uma serie", "transformar um assunto numa serie", "episodios de um canal", "biblia da serie", "serie de quadrinhos/HQ/video sobre X". Portao de aprovacao na biblia (flag auto pula). V2 do inemaref.
+Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, protagonista com folder, elenco, estilo, outline de episodios), e apos aprovacao gera todos os EPISODIOS e suas paginas em texto / HQ / video, reusando folder, quadrinho e motioncomic, largando os arquivos nomeados + manifesto.json numa pasta de destino. Use quando o usuario quiser "criar uma serie", "transformar um assunto numa serie", "episodios de um canal", "biblia da serie", "serie de quadrinhos/HQ/video sobre X". Portao de aprovacao na biblia (flag auto pula). V2 do arckheref.
 
 ## Mapa (etapa 1 do plano)
 
@@ -81,8 +81,8 @@ Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, p
 |---|---|
 | Tarefa | Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, protagonista com folder, elenco, estilo, outline de episodios), e apos aprovacao g… |
 | Entradas (gatilhos) | criar uma serie, transformar um assunto numa serie, episodios de um canal, biblia da serie, serie de quadrinhos/HQ/video sobre X |
-| Ferramentas citadas | ffmpeg, inemavox, pixflow, python, tts |
-| Processo (cabeçalhos) | Skill: serie — criador de serie ponta a ponta (passo 4 do inemaref) → Entrada → Passo 1 — escreva a biblia → Passo 2 — pacote de aprovacao → Passo 3 — roteiros dos episodios → Coerencia por episodio (variacoes + QC) → Passo 4 — rode o lote → Pre-requisitos → Tipos -> entrega → Estilo — moldura e cor_destaque |
+| Ferramentas citadas | ffmpeg, arckhevox, pixflow, python, tts |
+| Processo (cabeçalhos) | Skill: serie — criador de serie ponta a ponta (passo 4 do arckheref) → Entrada → Passo 1 — escreva a biblia → Passo 2 — pacote de aprovacao → Passo 3 — roteiros dos episodios → Coerencia por episodio (variacoes + QC) → Passo 4 — rode o lote → Pre-requisitos → Tipos -> entrega → Estilo — moldura e cor_destaque |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: scripts, tests · SKILL.md com 9,528 chars |
@@ -115,7 +115,7 @@ Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, p
 
 ## Cluster
 
-[inemaref](../clusters/inemaref.md)
+[arckheref](../clusters/arckheref.md)
 
 ## Notas de migração
 

@@ -1,14 +1,14 @@
 ---
 type: Skill
-title: inemaref-motioncomic
-description: Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante a sua narracao (push-in), com voz (TTS inemavox) e balao/SFX como camada. Use quando
+title: arckheref-motioncomic
+description: Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante a sua narracao (push-in), com voz (TTS arckhevox) e balao/SFX como camada. Use quando
   o usuario quiser "video…
-resource: file:///home/nmaldaner/.claude/skills/inemaref-motioncomic/SKILL.md
+resource: file:///home/nmaldaner/.claude/skills/arckheref-motioncomic/SKILL.md
 tags:
 - skill
-- inemaref
+- arckheref
 sources:
-- path: /home/nmaldaner/.claude/skills/inemaref-motioncomic/SKILL.md
+- path: /home/nmaldaner/.claude/skills/arckheref-motioncomic/SKILL.md
   author: human:nei
   last_modified: '2026-06-13'
 generated:
@@ -16,7 +16,7 @@ generated:
   at: '2026-09-14T17:24:22Z'
 status: draft
 related:
-- clusters/inemaref
+- clusters/arckheref
 skill:
   versao: ''
   invocacao_pelo_modelo: true
@@ -45,7 +45,7 @@ skill:
   ferramentas:
   - ffmpeg
   - flux
-  - inemavox
+  - arckhevox
   - pixflow
   - python
   - tts
@@ -59,26 +59,26 @@ skill:
   tamanho_skill_md: 9147
 migracao:
   estagio: inventariado
-  cluster: inemaref
+  cluster: arckheref
   destino: ''
   notas: ''
   atualizado: '2026-09-14'
 ---
 
-# inemaref-motioncomic
+# arckheref-motioncomic
 
 ## Descrição (do SKILL.md)
 
-Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante a sua narracao (push-in), com voz (TTS inemavox) e balao/SFX como camada. Use quando o usuario quiser "video de quadrinhos", "motion comic", "quadrinho narrado em video", "dar zoom no quadro quando narra", "transformar a HQ em video", "camera viajando sobre a pagina". Arte cartoon/manga, narracao voz-off, balao so com fala/expressao.
+Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante a sua narracao (push-in), com voz (TTS arckhevox) e balao/SFX como camada. Use quando o usuario quiser "video de quadrinhos", "motion comic", "quadrinho narrado em video", "dar zoom no quadro quando narra", "transformar a HQ em video", "camera viajando sobre a pagina". Arte cartoon/manga, narracao voz-off, balao so com fala/expressao.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante a sua narracao (push-in), com voz (TTS inemavox)… |
+| Tarefa | Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante a sua narracao (push-in), com voz (TTS arckhevox)… |
 | Entradas (gatilhos) | video de quadrinhos, motion comic, quadrinho narrado em video, dar zoom no quadro quando narra, transformar a HQ em video, camera viajando sobre a pagina |
-| Ferramentas citadas | ffmpeg, flux, inemavox, pixflow, python, tts |
-| Processo (cabeçalhos) | Skill: motioncomic — quadrinho em video com zoom (passo 3 do inemaref) → Duas formas → Como funciona (pipeline) → Entrada — o roteiro → Rodar → Ajustes (Forma B) → Narracao — revisao de escrita + pronuncia (antes do TTS) → Forma C — filme dirigido dos paineis (acao) → Help |
+| Ferramentas citadas | ffmpeg, flux, arckhevox, pixflow, python, tts |
+| Processo (cabeçalhos) | Skill: motioncomic — quadrinho em video com zoom (passo 3 do arckheref) → Duas formas → Como funciona (pipeline) → Entrada — o roteiro → Rodar → Ajustes (Forma B) → Narracao — revisao de escrita + pronuncia (antes do TTS) → Forma C — filme dirigido dos paineis (acao) → Help |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: scripts, tests · SKILL.md com 9,147 chars |
@@ -105,7 +105,7 @@ Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera
 
 ## Cluster
 
-[inemaref](../clusters/inemaref.md)
+[arckheref](../clusters/arckheref.md)
 
 ## Notas de migração
 

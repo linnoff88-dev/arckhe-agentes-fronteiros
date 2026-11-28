@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: videoanima
-description: 'História → filme animado vertical COM DIREÇÃO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedor escolhível). Para o caminho simples sem decupagem
+description: 'História → filme animado vertical COM DIREçãO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedor escolhível). Para o caminho simples sem decupagem
   nem escolha de provedor, use…'
 resource: file:///home/nmaldaner/.claude/skills/videoanima/SKILL.md
 tags:
@@ -27,7 +27,7 @@ skill:
   - chatterbox
   - ffmpeg
   - flux
-  - inemavox
+  - arckhevox
   - kling
   - python
   - veo
@@ -45,16 +45,16 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-História → filme animado vertical COM DIREÇÃO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedor escolhível). Para o caminho simples sem decupagem nem escolha de provedor, use videos-agnes.
+História → filme animado vertical COM DIREçãO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedor escolhível). Para o caminho simples sem decupagem nem escolha de provedor, use videos-agnes.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | História → filme animado vertical COM DIREÇÃO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedor escolhível). Para… |
+| Tarefa | História → filme animado vertical COM DIREçãO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedor escolhível). Para… |
 | Entradas (gatilhos) | — (extrair manualmente) |
-| Ferramentas citadas | chatterbox, ffmpeg, flux, inemavox, kling, python, veo |
-| Processo (cabeçalhos) | videoanima — história → decupagem → imagens → filme → O que esta skill faz de diferente → Passo 1 — escrever a decupagem → Passo 2 — escolher os provedores → Passo 3 — rodar e conferir → Armadilha medida: personagem-criança na Agnes → Áudio → O que já foi exercitado de verdade → Pré-requisitos |
+| Ferramentas citadas | chatterbox, ffmpeg, flux, arckhevox, kling, python, veo |
+| Processo (cabeçalhos) | videoanima — história → decupagem → imagens → filme → O que esta skill faz de diferente → Passo 1 — escrever a decupagem → Passo 2 — escolher os provedores → Passo 3 — rodar e conferir → Armadilha medida: personagem-criança na Agnes → áudio → O que já foi exercitado de verdade → Pré-requisitos |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: nenhuma · SKILL.md com 7,470 chars |

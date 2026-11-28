@@ -41,7 +41,7 @@ Em vez de manter um agente separado para cada função:
 Criar um agente geral, por exemplo:
 
 ```text
-JARVIS / INEMA AGENT
+JARVIS / ARCKHé AI AGENT
        ↓
  identifica intenção
        ↓
@@ -155,7 +155,7 @@ video-explicativo/
 │
 ├── references/
 │   ├── roteiro.md
-│   ├── estilo-inema.md
+│   ├── estilo-arckhe.md
 │   ├── exemplos.md
 │   └── formatos.md
 │
@@ -333,12 +333,12 @@ Por isso, nome e descrição das Skills precisam ser muito claros.
 Arquitetura sugerida:
 
 ```text
-                 VOCÊ
+                 VOCê
                    │
              objetivo/intenção
                    ↓
           ┌─────────────────┐
-          │ INEMA / JARVIS  │
+          │ ARCKHé AI / JARVIS  │
           │ General Agent   │
           └────────┬────────┘
                    │
@@ -356,17 +356,17 @@ Arquitetura sugerida:
       ↓            ↓            ↓
      MCP          APIs        SCRIPTS
       ↓            ↓            ↓
-             EXECUÇÃO
+             EXECUçãO
                  ↓
-            VERIFICAÇÃO
+            VERIFICAçãO
                  ↓
-             CRÍTICA
+             CRíTICA
                  ↓
               LOOP
                  ↓
              ENTREGA
                  ↓
-       APRENDE COM CORREÇÕES
+       APRENDE COM CORREçÕES
                  ↓
            ATUALIZA SKILL
 ```
@@ -375,7 +375,7 @@ Arquitetura sugerida:
 
 # Modelo arquitetural resumido
 
-## INTENÇÃO → CONTEXTO → SKILL → FERRAMENTAS → LOOP → APRENDIZADO
+## INTENçãO → CONTEXTO → SKILL → FERRAMENTAS → LOOP → APRENDIZADO
 
 Esse modelo permite transformar a forma de trabalhar com IA em um sistema operacional reutilizável.
 

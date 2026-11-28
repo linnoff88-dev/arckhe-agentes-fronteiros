@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: heygen-mcp
-description: 'Vídeo de avatar falante no HeyGen gastando os CRÉDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gastar API", "via mcp". A irmã heygen-cli faz o mesmo
+description: 'Vídeo de avatar falante no HeyGen gastando os CRéDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gastar API", "via mcp". A irmã heygen-cli faz o mesmo
   via API key. Também conecta/che…'
 resource: file:///home/nmaldaner/.claude/skills/heygen-mcp/SKILL.md
 tags:
@@ -47,13 +47,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Vídeo de avatar falante no HeyGen gastando os CRÉDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gastar API", "via mcp". A irmã heygen-cli faz o mesmo via API key. Também conecta/checa o conector MCP do HeyGen.
+Vídeo de avatar falante no HeyGen gastando os CRéDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gastar API", "via mcp". A irmã heygen-cli faz o mesmo via API key. Também conecta/checa o conector MCP do HeyGen.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Vídeo de avatar falante no HeyGen gastando os CRÉDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gastar API", "via mcp". A… |
+| Tarefa | Vídeo de avatar falante no HeyGen gastando os CRéDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gastar API", "via mcp". A… |
 | Entradas (gatilhos) | pela assinatura, sem gastar API, via mcp |
 | Ferramentas citadas | heygen, mcp, node, telegram |
 | Processo (cabeçalhos) | heygen-mcp → Pré-requisito: o conector MCP precisa estar ligado → Confirmar que está batendo na assinatura → Gerar o vídeo → Entregar no Telegram |

@@ -56,7 +56,7 @@ Análise estruturada pelos Seis Chapéus de De Bono com sistema anti-âncora int
 | Tarefa | Análise estruturada pelos Seis Chapéus de De Bono com sistema anti-âncora integrado e isolamento estrito entre fases. Use SEMPRE que o usuário quiser analisar… |
 | Entradas (gatilhos) | seis chapeus, seis chapéus, six hats, análise multi-perspectiva, me ajuda a pensar, quebra a âncora, prós e contras de verdade, devo fazer X? |
 | Ferramentas citadas | — |
-| Processo (cabeçalhos) | fs-seis-chapeus — Seis Chapéus + Anti-Âncora → Quando NÃO usar esta skill → Fase 0 — Sistema Anti-Âncora (obrigatória) → 0.1 Detecção de âncora → 0.2 Ruptura da âncora — 4 movimentos em ordem → 0.3 Classificação do problema → Regras de isolamento (não negociáveis) → Chapéu Azul (abertura) → Chapéu Branco → Chapéu Amarelo |
+| Processo (cabeçalhos) | fs-seis-chapeus — Seis Chapéus + Anti-âncora → Quando NãO usar esta skill → Fase 0 — Sistema Anti-âncora (obrigatória) → 0.1 Detecção de âncora → 0.2 Ruptura da âncora — 4 movimentos em ordem → 0.3 Classificação do problema → Regras de isolamento (não negociáveis) → Chapéu Azul (abertura) → Chapéu Branco → Chapéu Amarelo |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: references · SKILL.md com 9,394 chars |

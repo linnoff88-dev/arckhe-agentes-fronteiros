@@ -26,7 +26,7 @@ skill:
   ferramentas:
   - chatterbox
   - ffmpeg
-  - inemavox
+  - arckhevox
   - kling
   - python
   gatilhos:
@@ -53,7 +53,7 @@ Redubla um vídeo de personagem falando (Kling, Veo, Seedance) com voz clonada l
 |---|---|
 | Tarefa | Redubla um vídeo de personagem falando (Kling, Veo, Seedance) com voz clonada local, alinhando a fala nas batidas da boca — português correto sem perder o lip-… |
 | Entradas (gatilhos) | troca a voz, o português do Kling saiu ruim |
-| Ferramentas citadas | chatterbox, ffmpeg, inemavox, kling, python |
+| Ferramentas citadas | chatterbox, ffmpeg, arckhevox, kling, python |
 | Processo (cabeçalhos) | dublagem-compasso → Por que funciona → Como usar → Regras que evitam os defeitos já cometidos (não repetir) → Depois de dublar |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |

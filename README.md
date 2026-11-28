@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![agentes-fronteiros](guia/assets/banner.jpg)](https://inematds.github.io/agentes-fronteiros/guia/)
+[![agentes-fronteiros](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/agentes-fronteiros/guia/)
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/agentes-fronteiros/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/agentes-fronteiros/guia/**
 
-Projeto de **migração** do ecossistema INEMA de agentes especializados para
+Projeto de **migração** do ecossistema ARCKHé AI de agentes especializados para
 **um agente generalista + skills com contrato + ferramentas reutilizáveis +
 loop de validação + base de conhecimento viva**.
 
@@ -27,7 +27,7 @@ agentes-fronteiros/
 ├── README.md · PLANO.md · ARQUITETURA.md · CLAUDE.md · FALHAS.md
 ├── agent/                 # layout eve (convenção)
 │   ├── agent.yaml         # modelo, esforço, política de roteamento
-│   ├── instructions.md    # prompt sempre-ligado do agente generalista (INEMA AGENT)
+│   ├── instructions.md    # prompt sempre-ligado do agente generalista (ARCKHé AI AGENT)
 │   ├── skills/            # skills migradas (SKILL.md + references/ + scripts/ + contrato.yaml)
 │   ├── tools/             # ferramentas reutilizáveis (ffmpeg, transcrição, render, validação)
 │   ├── connections/ channels/ schedules/ subagents/ hooks/ lib/ sandbox/
@@ -56,7 +56,7 @@ agentes-fronteiros/
 Requisitos: **Python 3.11+** e **PyYAML**. Não há build, banco nem framework.
 
 ```bash
-git clone https://github.com/inematds/agentes-fronteiros
+git clone https://github.com/linnoff88-dev/agentes-fronteiros
 cd agentes-fronteiros
 
 # PyYAML (único pacote fora da biblioteca padrão)
@@ -81,7 +81,7 @@ python3 tools/inventario.py
 
 Escreve uma página OKF por skill em `wiki/skills/`, por agente em `wiki/agentes/` e um
 cluster por grupo de skills que disputam a mesma intenção em `wiki/clusters/`. Regenera os
-`index.md` e registra uma linha em `wiki/log.md`. É idempotente: rodar de novo sem mudanças
+`index.md` e registra uma linha em `wiki/log.md`. é idempotente: rodar de novo sem mudanças
 não altera nada, e **preserva** o campo `migracao:` e a seção "Notas de migração" de cada página.
 
 Opções: `--dry-run` (só mostra), `--skills DIR`, `--agents DIR`, `--wiki DIR`.
@@ -181,8 +181,8 @@ Estágios (os 9 passos da estratégia prática do plano, compactados):
 
 O plano manda começar por 3 agentes. Os contratos-piloto estão em `migracao/contratos/`:
 
-- **reels** → cluster `reels` (`reel-edita-inema`, `reel-edita-inematds`, `forja-reel`, `roteirista-inema`)
+- **reels** → cluster `reels` (`reel-edita-arckhe`, `reel-edita-linnoff88-dev`, `forja-reel`, `roteirista-arckhe`)
 - **video-explicativo** → cluster `video-explicativo` (`video-explicativo`, `videoprodutor`, `faceless-explainer`)
-- **curso** → cluster `curso` (`formato-curso-v5`, `formato-curso-v2`, `revisar-curso`, `videos-cursos-inema`)
+- **curso** → cluster `curso` (`formato-curso-v5`, `formato-curso-v2`, `revisar-curso`, `videos-cursos-arckhe`)
 
 `cria-books`, citado no plano, não existe como skill local: fica registrado como lacuna.

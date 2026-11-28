@@ -45,7 +45,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Gera IMAGENS avulsas com a API Agnes AI (agnes-image-2.1-flash) a custo US$ 0, com todos os parâmetros e armadilhas já MEDIDOS. Use SEMPRE que o usuário pedir "gera uma imagem", "cria uma arte/ilustração", "imagem de X", "thumbnail", "capa", "mockup", ou quiser text2img/img2img/edição via Agnes. Cobre proporções, resoluções 1K-4K, referência de imagem (img2img), e as regras que evitam os defeitos conhecidos (texto, cauda/cabeça dupla, contaminação de estilo, filtro de conteúdo em PT). NÃO use para transformar história em filme (aí é videos-agnes).
+Gera IMAGENS avulsas com a API Agnes AI (agnes-image-2.1-flash) a custo US$ 0, com todos os parâmetros e armadilhas já MEDIDOS. Use SEMPRE que o usuário pedir "gera uma imagem", "cria uma arte/ilustração", "imagem de X", "thumbnail", "capa", "mockup", ou quiser text2img/img2img/edição via Agnes. Cobre proporções, resoluções 1K-4K, referência de imagem (img2img), e as regras que evitam os defeitos conhecidos (texto, cauda/cabeça dupla, contaminação de estilo, filtro de conteúdo em PT). NãO use para transformar história em filme (aí é videos-agnes).
 
 ## Mapa (etapa 1 do plano)
 

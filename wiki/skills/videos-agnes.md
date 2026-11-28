@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: videos-agnes
-description: História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir DIREÇÃO (decupagem, câmera, ritmo) ou escolher provedor,
+description: História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir DIREçãO (decupagem, câmera, ritmo) ou escolher provedor,
   use videoanima. Imagem…
 resource: file:///home/nmaldaner/.claude/skills/videos-agnes/SKILL.md
 tags:
@@ -27,7 +27,7 @@ skill:
   - chatterbox
   - ffmpeg
   - flux
-  - inemavox
+  - arckhevox
   - python
   - telegram
   - tts
@@ -45,15 +45,15 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir DIREÇÃO (decupagem, câmera, ritmo) ou escolher provedor, use videoanima. Imagem avulsa é imagens-agnes.
+História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir DIREçãO (decupagem, câmera, ritmo) ou escolher provedor, use videoanima. Imagem avulsa é imagens-agnes.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir DIREÇÃO (decupagem,… |
+| Tarefa | História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir DIREçãO (decupagem,… |
 | Entradas (gatilhos) | — (extrair manualmente) |
-| Ferramentas citadas | chatterbox, ffmpeg, flux, inemavox, python, telegram, tts |
+| Ferramentas citadas | chatterbox, ffmpeg, flux, arckhevox, python, telegram, tts |
 | Processo (cabeçalhos) | videos-agnes — história → filme narrado (Agnes AI, US$ 0) → Fluxo → REGRA: revisar o texto antes da narração (`revisao.py`, automático) → Para uma história NOVA → Regras não-óbvias (medidas — ver `~/projetos/agnes-nei/NOTAS-API.md`) → Limitações conhecidas (avisar o usuário, não esconder) → Pré-requisitos |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
