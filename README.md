@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![agentes-fronteiros](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/guia/)
+[![agentes-fronteiros](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/guia/index.html)
 
 ## 📖 Guia de uso
 
