@@ -10,7 +10,7 @@ Code (skills, agentes `.md`, MCP, hooks). Nada aqui pretende compilar com `eve b
 | Slot eve (`agent/…`) | O que é no eve | Equivalente aqui (Claude Code) |
 |---|---|---|
 | `agent.ts` | modelo + config de runtime | `agent/agent.yaml` (modelo, esforço, política de roteamento) |
-| `instructions.md` | system prompt sempre ligado (obrigatório) | `agent/instructions.md` — o ARCKHé AI AGENT generalista; alimenta `CLAUDE.md`/prompt base |
+| `instructions.md` | system prompt sempre ligado (obrigatório) | `agent/instructions.md` — o ARCKHÉ AI AGENT generalista; alimenta `CLAUDE.md`/prompt base |
 | `skills/<x>.md` | procedimento carregado sob demanda via `load_skill` | `agent/skills/<x>/SKILL.md` — a ferramenta Skill do Claude Code |
 | `tools/<x>.ts` | função tipada que o modelo chama | `agent/tools/<x>.py` — script pronto executado via Bash (contrato de CLI + JSON) |
 | `connections/` | MCP e serviços externos | `agent/connections/*.md` — lista de MCPs em uso (magnific, metricool, chrome…) |

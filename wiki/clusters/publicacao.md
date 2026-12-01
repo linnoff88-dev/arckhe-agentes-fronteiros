@@ -34,9 +34,9 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | Skill | Descrição | Scripts | Ferramentas |
 |---|---|---|---|
 | [anuncio-edita](../skills/anuncio-edita.md) |  | 9 | chatterbox, ffmpeg, arckhevox, python, whisper |
-| [atualiza-portal](../skills/atualiza-portal.md) | Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHé AI — portal (linnoff88-dev.github.io), arckhebuscas e catálog… | 1 | flux, github, node, supabase, telegram |
+| [atualiza-portal](../skills/atualiza-portal.md) | Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHÉ AI — portal (https://linnoff88-dev.github.io/arckhe-agentes-fronteiros), arckhebuscas e catálog… | 1 | flux, github, node, supabase, telegram |
 | [audit-ablacao](../skills/audit-ablacao.md) | Auditoria de ablação (somente diagnóstico) do CLAUDE.md, das skills e dos hooks de um projeto ou da config gl… | 0 |  |
-| [projetos-landing-guia](../skills/projetos-landing-guia.md) | Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHé AI dark amb… | 1 | ffmpeg, flux, github, node, openai |
+| [projetos-landing-guia](../skills/projetos-landing-guia.md) | Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHÉ AI dark amb… | 1 | ffmpeg, flux, github, node, openai |
 | [property-360](../skills/property-360.md) | Transforma várias fotos comuns de um MESMO cômodo (ou só uma descrição em texto) numa panorâmica 360° equiret… | 0 | flux, gemini, magnific, python |
 | [web-artifacts-builder](../skills/web-artifacts-builder.md) | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web tec… | 2 | node, playwright |
 

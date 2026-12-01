@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: videos-cursos-arckhe
-description: 'Gera os vídeos de um curso ARCKHé AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa por módulo/dia. Aceita pedidos parciais.'
+description: 'Gera os vídeos de um curso ARCKHÉ AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa por módulo/dia. Aceita pedidos parciais.'
 resource: file:///home/nmaldaner/.claude/skills/videos-cursos-arckhe/SKILL.md
 tags:
 - skill
@@ -55,16 +55,16 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Gera os vídeos de um curso ARCKHé AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa por módulo/dia. Aceita pedidos parciais.
+Gera os vídeos de um curso ARCKHÉ AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa por módulo/dia. Aceita pedidos parciais.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Gera os vídeos de um curso ARCKHé AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa por módulo/dia. Ace… |
+| Tarefa | Gera os vídeos de um curso ARCKHÉ AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa por módulo/dia. Ace… |
 | Entradas (gatilhos) | — (extrair manualmente) |
 | Ferramentas citadas | chatterbox, ffmpeg, flux, github, hyperframes, arckhevox, node, tts |
-| Processo (cabeçalhos) | Vídeos de Cursos ARCKHé AI → As 3 partes (o usuário escolhe quais fazer) → Configuração (voz, provedor, formato) — com defaults → Fluxo de trabalho → 1. Setup do projeto → copie os scripts da skill pra raiz do projeto (ao lado de specs.mjs): → fontes locais (Sora/Inter/JetBrains) — NãO usar CDN: → 2. Detectar formato e extrair o conteúdo do site → 3. Escrever os specs → 4. Gerar (pipeline por id) |
+| Processo (cabeçalhos) | Vídeos de Cursos ARCKHÉ AI → As 3 partes (o usuário escolhe quais fazer) → Configuração (voz, provedor, formato) — com defaults → Fluxo de trabalho → 1. Setup do projeto → copie os scripts da skill pra raiz do projeto (ao lado de specs.mjs): → fontes locais (Sora/Inter/JetBrains) — NãO usar CDN: → 2. Detectar formato e extrair o conteúdo do site → 3. Escrever os specs → 4. Gerar (pipeline por id) |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: assets, references, scripts · SKILL.md com 11,399 chars |

@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: reel-edita-arckhe
-description: 'Monta o REEL EMPILHADO da marca ARCKHé AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor, gerar o explicativo, gerar visuais, e capa de impacto
+description: 'Monta o REEL EMPILHADO da marca ARCKHÉ AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor, gerar o explicativo, gerar visuais, e capa de impacto
   (retenção/gancho/viral).…'
 resource: file:///home/nmaldaner/.claude/skills/reel-edita-arckhe/SKILL.md
 tags:
@@ -67,16 +67,16 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Monta o REEL EMPILHADO da marca ARCKHé AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor, gerar o explicativo, gerar visuais, e capa de impacto (retenção/gancho/viral). Gatilho: "faz o reel disso", ou um MP4 de avatar 16:9.
+Monta o REEL EMPILHADO da marca ARCKHÉ AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor, gerar o explicativo, gerar visuais, e capa de impacto (retenção/gancho/viral). Gatilho: "faz o reel disso", ou um MP4 de avatar 16:9.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Monta o REEL EMPILHADO da marca ARCKHé AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor, gerar o explicativo… |
+| Tarefa | Monta o REEL EMPILHADO da marca ARCKHÉ AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor, gerar o explicativo… |
 | Entradas (gatilhos) | faz o reel disso |
 | Ferramentas citadas | ffmpeg, flux, groq, heygen, hyperframes, arckhevox, python, telegram, whisper |
-| Processo (cabeçalhos) | reel-edita-arckhe — Vídeos 16:9 → reel empilhado ARCKHé AI → Regras de ouro (leia antes de tudo) → Entrada, modo e workspace → FASE 1 — (se precisar) BLOQUEAR O CORTE · `references/01-corte-e-limpeza.md` → FASE 1.5 — LER E PROPOR TRATAMENTO · `references/04-recetas.md` → FASE 2 — PREPARAR AS PEçAS (conforme o modo) · `references/09-modos.md` → FASE 3 — COMPOR O EMPILHADO · `references/10-composicao-empilhada.md` → FASE 4 — SFX, QC E ENTREGA · `references/03-sfx-e-qc.md` → FASE 5 — REVISOR (subagente independente, OBRIGATÓRIO) · `references/05-revisor.md` → Regras que não se negociam |
+| Processo (cabeçalhos) | reel-edita-arckhe — Vídeos 16:9 → reel empilhado ARCKHÉ AI → Regras de ouro (leia antes de tudo) → Entrada, modo e workspace → FASE 1 — (se precisar) BLOQUEAR O CORTE · `references/01-corte-e-limpeza.md` → FASE 1.5 — LER E PROPOR TRATAMENTO · `references/04-recetas.md` → FASE 2 — PREPARAR AS PEçAS (conforme o modo) · `references/09-modos.md` → FASE 3 — COMPOR O EMPILHADO · `references/10-composicao-empilhada.md` → FASE 4 — SFX, QC E ENTREGA · `references/03-sfx-e-qc.md` → FASE 5 — REVISOR (subagente independente, OBRIGATÓRIO) · `references/05-revisor.md` → Regras que não se negociam |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: references, scripts · SKILL.md com 9,364 chars |

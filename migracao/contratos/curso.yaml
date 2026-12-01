@@ -2,7 +2,7 @@ skill: curso
 versao: 0.1.0
 cluster: curso
 origem:
-  - formato-curso-v5        # público 40+ leigo, ARCKHé AI.PRO, página única (em uso)
+  - formato-curso-v5        # público 40+ leigo, ARCKHÉ AI.PRO, página única (em uso)
   - formato-curso-v2        # dark âmbar + camada de aprendizagem (em uso)
   - formato-curso / v3 / v4 # só manutenção de cursos antigos (não migrar; referenciar)
   - revisar-curso           # auditoria → vira o validador do loop
@@ -13,7 +13,7 @@ trigger:
   - curso sobre X
   - trilha / módulos / aulas
   - formato de curso v5 / v2
-  - curso para leigos / curso 40+ / ARCKHé AI.PRO
+  - curso para leigos / curso 40+ / ARCKHÉ AI.PRO
 nao_usar_quando:
   - guia/landing de projeto (→ publicacao / projetos-landing-guia)
   - só revisar curso existente (usa o validador diretamente)

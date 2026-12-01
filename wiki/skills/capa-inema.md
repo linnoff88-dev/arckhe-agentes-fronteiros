@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: capa-arckhe
-description: Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia
+description: Gera a capa oficial ARCKHÉ AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia
   novo deve produzir a capa por…
 resource: file:///home/nmaldaner/.claude/skills/capa-arckhe/SKILL.md
 tags:
@@ -46,13 +46,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia novo deve produzir a capa por aqui. Também roda em lote em vários repos.
+Gera a capa oficial ARCKHÉ AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb. Todo curso ou página de guia novo deve produzir a capa por aqui. Também roda em lote em vários repos.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb.… |
+| Tarefa | Gera a capa oficial ARCKHÉ AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts split (default) e fb.… |
 | Entradas (gatilhos) | — (extrair manualmente) |
 | Ferramentas citadas | flux, node, playwright, vercel |
 | Processo (cabeçalhos) | capa-arckhe → Quando usar → Dois layouts → Uso → Dependências (checar antes) → Rodar em lote → Padrão visual (não mudar sem pedir) |

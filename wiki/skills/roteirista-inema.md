@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: roteirista-arckhe
-description: Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHé AI.TDS (gancho nos 3 primeiros segundos, uma tese por vídeo, gatilhos psicológicos
+description: Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros segundos, uma tese por vídeo, gatilhos psicológicos
   calibrados, regras de CTA do…
 resource: file:///home/nmaldaner/.claude/skills/roteirista-arckhe/SKILL.md
 tags:
@@ -41,16 +41,16 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHé AI.TDS (gancho nos 3 primeiros segundos, uma tese por vídeo, gatilhos psicológicos calibrados, regras de CTA do ARCKHé AI.CLUB). Use esta skill sempre que o usuário enviar uma ideia de conteúdo, um rascunho de fala, um tema, um desabafo sobre o mercado, ou pedir "organiza isso", "faz um roteiro", "transforma em vídeo" — mesmo que a ideia venha desorganizada, ditada por voz ou misturando vários assuntos.
+Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros segundos, uma tese por vídeo, gatilhos psicológicos calibrados, regras de CTA do ARCKHÉ AI.CLUB). Use esta skill sempre que o usuário enviar uma ideia de conteúdo, um rascunho de fala, um tema, um desabafo sobre o mercado, ou pedir "organiza isso", "faz um roteiro", "transforma em vídeo" — mesmo que a ideia venha desorganizada, ditada por voz ou misturando vários assuntos.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHé AI.TDS (gancho nos 3 primeiros segundos, uma tese po… |
+| Tarefa | Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros segundos, uma tese po… |
 | Entradas (gatilhos) | organiza isso, faz um roteiro, transforma em vídeo |
 | Ferramentas citadas | — |
-| Processo (cabeçalhos) | Roteirista ARCKHé AI.TDS → Contexto fixo do canal → Processo (siga nesta ordem) → 1. Extrair a tese → 2. Escolher o gatilho psicológico → 3. Escrever o roteiro → [TíTULO INTERNO DO VíDEO] → 4. Aplicar a regra de CTA → 5. Entregar → Métricas (quando o usuário trouxer dados) |
+| Processo (cabeçalhos) | Roteirista ARCKHÉ AI.TDS → Contexto fixo do canal → Processo (siga nesta ordem) → 1. Extrair a tese → 2. Escolher o gatilho psicológico → 3. Escrever o roteiro → [TíTULO INTERNO DO VíDEO] → 4. Aplicar a regra de CTA → 5. Entregar → Métricas (quando o usuário trouxer dados) |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: nenhuma · SKILL.md com 6,042 chars |

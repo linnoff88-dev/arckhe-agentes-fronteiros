@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![agentes-fronteiros](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/agentes-fronteiros/guia/es/)
+[![agentes-fronteiros](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/agentes-fronteiros/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/guia/es/**
 
-Proyecto de **migración** del ecosistema ARCKHé AI de agentes especializados hacia
+Proyecto de **migración** del ecosistema ARCKHÉ AI de agentes especializados hacia
 **un agente generalista + skills con contrato + herramientas reutilizables +
 bucle de validación + base de conocimiento viva**.
 
@@ -23,11 +23,11 @@ Tres referencias combinadas:
 ## Estructura
 
 ```text
-agentes-fronteiros/
+arckhe-agentes-fronteiros/
 ├── README.md · PLANO.md · ARQUITETURA.md · CLAUDE.md · FALHAS.md
 ├── agent/                 # estructura eve (convención)
 │   ├── agent.yaml         # modelo, esfuerzo, política de enrutamiento
-│   ├── instructions.md    # prompt siempre activo del agente generalista (ARCKHé AI AGENT)
+│   ├── instructions.md    # prompt siempre activo del agente generalista (ARCKHÉ AI AGENT)
 │   ├── skills/            # skills migradas (SKILL.md + references/ + scripts/ + contrato.yaml)
 │   ├── tools/             # herramientas reutilizables (ffmpeg, transcripción, renderizado, validación)
 │   ├── connections/ channels/ schedules/ subagents/ hooks/ lib/ sandbox/
@@ -56,7 +56,7 @@ agentes-fronteiros/
 Requisitos: **Python 3.11+** y **PyYAML**. No requiere compilación, base de datos ni framework.
 
 ```bash
-git clone https://github.com/linnoff88-dev/agentes-fronteiros
+git clone https://github.com/linnoff88-dev/arckhe-agentes-fronteiros
 cd agentes-fronteiros
 
 # PyYAML (único paquete fuera de la biblioteca estándar)

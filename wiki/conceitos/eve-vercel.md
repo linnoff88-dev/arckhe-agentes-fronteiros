@@ -16,7 +16,7 @@ related: [conceitos/agente-base, conceitos/router]
 
 # eve (Vercel) — "the filesystem is the authoring interface"
 
-Repositório local: `~/projetos/eve` (guia em https://linnoff88-dev.github.io/eve/guia/).
+Repositório local: `~/projetos/eve` (guia em https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/guia/).
 
 ## Layout recomendado
 ```text

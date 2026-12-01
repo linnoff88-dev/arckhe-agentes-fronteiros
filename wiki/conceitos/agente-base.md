@@ -1,6 +1,6 @@
 ---
 type: Conceito
-title: Agente base (ARCKHé AI AGENT)
+title: Agente base (ARCKHÉ AI AGENT)
 description: O agente generalista que substitui os agentes especializados — identifica intenção, escolhe skill, carrega contexto, chama ferramentas, executa, valida e aprende.
 tags: [agente-base, generalista, jarvis]
 sources:
@@ -13,7 +13,7 @@ related: [conceitos/plano-migracao, conceitos/router, conceitos/eve-vercel]
 # Agente base
 
 ```text
-ARCKHé AI AGENT → identifica intenção → escolhe SKILL → carrega contexto necessário
+ARCKHÉ AI AGENT → identifica intenção → escolhe SKILL → carrega contexto necessário
             → chama ferramentas → executa → valida → entrega → aprende
 ```
 
@@ -29,7 +29,7 @@ Prompt sempre-ligado: `agent/instructions.md`. Config: `agent/agent.yaml`.
 | Agente/skill hoje | Vira |
 |---|---|
 | `video-explicativo`, `videoprodutor`, `faceless-explainer` | skill `video-explicativo` com references por variante |
-| `reel-edita-arckhe`, `reel-edita-linnoff88-dev`, `forja-reel` | skill `reels` (modos: empilhado ARCKHé AI · talking-head ARCKHé AITDS) |
+| `reel-edita-arckhe`, `reel-edita-linnoff88-dev`, `forja-reel` | skill `reels` (modos: empilhado ARCKHÉ AI · talking-head ARCKHÉ AITDS) |
 | `formato-curso-v5` / `v2` | skill `curso` (v5 leigo · v2 dark âmbar); v1/v3/v4 só manutenção |
 | `maestro-roteador`, `diretor-ecossistema` | absorvidos na seção Router do `instructions.md` |
 | Conselho (`mestre-do-conselho` + membros) | permanecem em `agent/subagents/` |

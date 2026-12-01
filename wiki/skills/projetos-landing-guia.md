@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: projetos-landing-guia
-description: 'Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHé AI dark ambar, pronta pra GitHub Pages. Gatilho: "pagina/landing/site/guia de uso do projeto",
+description: 'Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHÉ AI dark ambar, pronta pra GitHub Pages. Gatilho: "pagina/landing/site/guia de uso do projeto",
   ou GitHub Pages para um re…'
 resource: file:///home/nmaldaner/.claude/skills/projetos-landing-guia/SKILL.md
 tags:
@@ -46,13 +46,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHé AI dark ambar, pronta pra GitHub Pages. Gatilho: "pagina/landing/site/guia de uso do projeto", ou GitHub Pages para um repo.
+Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHÉ AI dark ambar, pronta pra GitHub Pages. Gatilho: "pagina/landing/site/guia de uso do projeto", ou GitHub Pages para um repo.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHé AI dark ambar, pronta pra GitHub Pages. Gatilho: "pagina/land… |
+| Tarefa | Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHÉ AI dark ambar, pronta pra GitHub Pages. Gatilho: "pagina/land… |
 | Entradas (gatilhos) | pagina/landing/site/guia de uso do projeto |
 | Ferramentas citadas | ffmpeg, flux, github, node, openai |
 | Processo (cabeçalhos) | projetos-landing-guia → Regra de repositorio (nao quebrar) → Fluxo → Referencia no README (obrigatorio) → Invariantes de design (nao quebrar) → Estrutura (secoes do template) → Publicar no GitHub Pages (via GitHub Actions) → 1. garanta que nao ha segredos versionados → 2. NAO deixe placeholder do template sem preencher → 3. workflow de deploy estatico (path:'.', serve da raiz — guia fica em .../<repo>/guia/) |

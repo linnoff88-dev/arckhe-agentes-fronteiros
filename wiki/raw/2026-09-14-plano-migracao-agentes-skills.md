@@ -41,7 +41,7 @@ Em vez de manter um agente separado para cada função:
 Criar um agente geral, por exemplo:
 
 ```text
-JARVIS / ARCKHé AI AGENT
+JARVIS / ARCKHÉ AI AGENT
        ↓
  identifica intenção
        ↓
@@ -338,7 +338,7 @@ Arquitetura sugerida:
              objetivo/intenção
                    ↓
           ┌─────────────────┐
-          │ ARCKHé AI / JARVIS  │
+          │ ARCKHÉ AI / JARVIS  │
           │ General Agent   │
           └────────┬────────┘
                    │

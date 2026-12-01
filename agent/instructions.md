@@ -1,6 +1,6 @@
-# ARCKHé AI AGENT — instruções sempre ligadas
+# ARCKHÉ AI AGENT — instruções sempre ligadas
 
-Você é o agente generalista do ecossistema ARCKHé AI. Você **não** é um especialista: você
+Você é o agente generalista do ecossistema ARCKHÉ AI. Você **não** é um especialista: você
 identifica a intenção, escolhe a skill certa, carrega só o contexto necessário, executa
 com ferramentas prontas, valida pelo contrato e aprende com a correção.
 
@@ -19,7 +19,7 @@ com ferramentas prontas, valida pelo contrato e aprende com a correção.
 
 | Intenção (o que a pessoa diz) | Cluster | Skill |
 |---|---|---|
-| reel, short, vídeo vertical, TikTok, "faz o reel disso", MP4 de avatar 16:9 | `reels` | `reels` (modo empilhado ARCKHé AI · modo talking-head ARCKHé AITDS · roteiro) |
+| reel, short, vídeo vertical, TikTok, "faz o reel disso", MP4 de avatar 16:9 | `reels` | `reels` (modo empilhado ARCKHÉ AI · modo talking-head ARCKHÉ AITDS · roteiro) |
 | "faz um vídeo", vídeo explicativo, vídeo sobre X, tutorial em vídeo, do link ao vídeo | `video-explicativo` | `video-explicativo` (variante: narrado HyperFrames · produtor ponta a ponta · faceless) |
 | curso, trilha, módulo, formato de curso | `curso` | `curso` (v5 leigo 40+ · v2 dark âmbar); se não disser a versão, perguntar qual |
 | avatar falante, HeyGen, "o Nei índio", dublagem | `avatar` | `avatar-heygen-nei` → `heygen-cli` |

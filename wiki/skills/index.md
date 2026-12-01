@@ -10,14 +10,14 @@ Gerado por `tools/inventario.py`. Estágio de migração entre crases.
 - [algorithmic-art](algorithmic-art.md) — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art… · `inventariado`
 - [animation-designer](animation-designer.md) — Expert in web animations, transitions, and motion design using Framer Motion and CSS · `inventariado`
 - [anuncio-edita](anuncio-edita.md) —  · `inventariado`
-- [atualiza-portal](atualiza-portal.md) — Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHé AI — portal (linnoff88-dev.github.io), arckhebuscas e catálogo PRO — com commit e push nos… · `inventariado`
+- [atualiza-portal](atualiza-portal.md) — Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHÉ AI — portal (https://linnoff88-dev.github.io/arckhe-agentes-fronteiros), arckhebuscas e catálogo PRO — com commit e push nos… · `inventariado`
 - [audit-ablacao](audit-ablacao.md) — Auditoria de ablação (somente diagnóstico) do CLAUDE.md, das skills e dos hooks de um projeto ou da config global. Classifica cada instruçã… · `inventariado`
 - [auditor-video-ia](auditor-video-ia.md) — Audita prompts, gerações e anúncios criados com IA antes de gastar mais ou publicar. Usar quando alguém disser "/auditor-video-ia", "revisa… · `inventariado`
 - [avaliar-erros-de-fluxos](avaliar-erros-de-fluxos.md) — Diagnostica erros e fragilidades em fluxos n8n/Make (lógica, expressões, filtros, paginação, nulos, N+1, timeouts) e propõe correções testá… · `inventariado`
 - [avatar-heygen-nei](avatar-heygen-nei.md) — Gera vídeo do avatar falante do Nei no HeyGen escolhendo entre os LOOKS/personagens dele (velho, beje, frio, índio, computador, quadro sol,… · `inventariado`
 - [beautiful-mermaid](beautiful-mermaid.md) — Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram. · `inventariado`
 - [brand-guidelines](brand-guidelines.md) — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Us… · `inventariado`
-- [capa-arckhe](capa-arckhe.md) — Gera a capa oficial ARCKHé AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts s… · `inventariado`
+- [capa-arckhe](capa-arckhe.md) — Gera a capa oficial ARCKHÉ AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca — em `capa/capa.png`. Layouts s… · `inventariado`
 - [clima](clima.md) — Clima atual e previsão (até 16 dias) de qualquer cidade via Open-Meteo, sem API key, em PT-BR. Vale também para decisões que dependem do te… · `inventariado`
 - [comfy-build](comfy-build.md) — Build a custom ComfyUI environment on the Comfy developer platform with comfy-cli: turn a local install, a ComfyUI Desktop snapshot, a work… · `inventariado`
 - [comfy-debug](comfy-debug.md) — Debugging skill for the comfy CLI — failed workflows, stuck jobs, error envelopes, and the fastest path from "it broke" to "fixed". · `inventariado`
@@ -38,18 +38,18 @@ Gerado por `tools/inventario.py`. Estágio de migração entre crases.
 - [figma](figma.md) — Import Figma content into a HyperFrames composition — rendered assets, brand tokens, components, storyboard sections → reconstructed motion… · `inventariado`
 - [filme](filme.md) — historia.json (do skill roteiro) vira FILME narrado em parallax 2.5D no pixflow — camera por emocao, musica e SFX, sem IA de video. Gatilho… · `inventariado`
 - [forja-reel](forja-reel.md) — META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dent… · `inventariado`
-- [formato-curso-v2](formato-curso-v2.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB COM camada de aprendizagem por cima — progresso/marcar… · `mapeado`
-- [formato-curso-v3](formato-curso-v3.md) — curso ARCKHé AI v3 — pagina de LEITURA editorial, papel quente + serif + 1 acento azul-ardosia, profundidade na MARGEM via sidenotes, camada de… · `inventariado`
-- [formato-curso-v4](formato-curso-v4.md) — curso ARCKHé AI v4 — PáGINA ÚNICA (trilha + aulas como views, roteamento por hash), dark editorial COM movimento (cold-open que fisga + corpo d… · `inventariado`
-- [formato-curso-v5](formato-curso-v5.md) — curso ARCKHé AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLICO ADULTO 40+ LEIGO, ocupado e… · `mapeado`
-- [formato-curso](formato-curso.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para criar,… · `inventariado`
+- [formato-curso-v2](formato-curso-v2.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHÉ AI.CLUB COM camada de aprendizagem por cima — progresso/marcar… · `mapeado`
+- [formato-curso-v3](formato-curso-v3.md) — curso ARCKHÉ AI v3 — pagina de LEITURA editorial, papel quente + serif + 1 acento azul-ardosia, profundidade na MARGEM via sidenotes, camada de… · `inventariado`
+- [formato-curso-v4](formato-curso-v4.md) — curso ARCKHÉ AI v4 — PáGINA ÚNICA (trilha + aulas como views, roteamento por hash), dark editorial COM movimento (cold-open que fisga + corpo d… · `inventariado`
+- [formato-curso-v5](formato-curso-v5.md) — curso ARCKHÉ AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLICO ADULTO 40+ LEIGO, ocupado e… · `mapeado`
+- [formato-curso](formato-curso.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHÉ AI.CLUB. Use esta skill SEMPRE que o usuario pedir para criar,… · `inventariado`
 - [fs-seis-chapeus](fs-seis-chapeus.md) — Análise estruturada pelos Seis Chapéus de De Bono com sistema anti-âncora integrado e isolamento estrito entre fases. Use SEMPRE que o usuá… · `inventariado`
 - [general-video](general-video.md) — Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or… · `inventariado`
 - [generate](generate.md) — Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, paga só quando o local não dá co… · `inventariado`
 - [grill-me](grill-me.md) — A relentless interview to sharpen a plan or design. · `inventariado`
 - [heygen-cli](heygen-cli.md) — Roteiro de texto vira vídeo de AVATAR FALANTE no HeyGen (via API key), MP4 entregue no Telegram. Também lista vozes, avatares e looks. Rend… · `inventariado`
 - [heygen-mcp](heygen-mcp.md) — Vídeo de avatar falante no HeyGen gastando os CRéDITOS DA ASSINATURA (via MCP), não o wallet de API. Gatilho: "pela assinatura", "sem gasta… · `inventariado`
-- [heygen-video-nei](heygen-video-nei.md) — Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "ARCKHé AI TIME" e motor… · `inventariado`
+- [heygen-video-nei](heygen-video-nei.md) — Cria um vídeo de avatar na HeyGen pelo navegador (extensão Claude in Chrome/Edge) usando o avatar "Nei Maldaner", voz "ARCKHÉ AI TIME" e motor… · `inventariado`
 - [hyperframes-animation](hyperframes-animation.md) — All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techn… · `inventariado`
 - [hyperframes-audio](hyperframes-audio.md) — Use when audio already placed in a HyperFrames composition needs to be mixed: fade-in/fade-out, crossfade, track gain or volume, volume aut… · `inventariado`
 - [hyperframes-cli](hyperframes-cli.md) — Use the HyperFrames CLI development loop: init, add, catalog, capture, lint, check, snapshot, compare, grade-compare, preview, play, presen… · `inventariado`
@@ -90,15 +90,15 @@ Gerado por `tools/inventario.py`. Estágio de migração entre crases.
 - [printing-press-score](printing-press-score.md) — Score a generated CLI against the Steinberger bar, compare two CLIs side-by-side · `inventariado`
 - [printing-press](printing-press.md) — Generate a ship-ready CLI for an API with a lean research -> generate -> build -> shipcheck loop. · `inventariado`
 - [product-launch-video](product-launch-video.md) — Turn a product or marketing URL, pasted script, or brief into a product launch / promo video — SaaS promos, feature reveals, product demos,… · `inventariado`
-- [projetos-landing-guia](projetos-landing-guia.md) — Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHé AI dark ambar, pronta pra GitHub Pages. G… · `inventariado`
+- [projetos-landing-guia](projetos-landing-guia.md) — Pagina unica de LANDING + GUIA DE USO de um projeto, self-contained em guia/index.html, padrao ARCKHÉ AI dark ambar, pronta pra GitHub Pages. G… · `inventariado`
 - [property-360](property-360.md) — Transforma várias fotos comuns de um MESMO cômodo (ou só uma descrição em texto) numa panorâmica 360° equiretangular 2:1 (4096×2048) fotorr… · `inventariado`
-- [reel-edita-arckhe](reel-edita-arckhe.md) — Monta o REEL EMPILHADO da marca ARCKHé AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor,… · `mapeado`
-- [reel-edita-linnoff88-dev](reel-edita-linnoff88-dev.md) — Converte um vídeo bruto vertical num reel/TikTok produzido com o estilo de ARCKHé AITDS — corta repetições/silêncios/erros, propõe um tratament… · `inventariado`
+- [reel-edita-arckhe](reel-edita-arckhe.md) — Monta o REEL EMPILHADO da marca ARCKHÉ AI (9:16) a partir de vídeos 16:9 — topo impactante, avatar no meio, explicativo na base. Modos: compor,… · `mapeado`
+- [reel-edita-linnoff88-dev](reel-edita-linnoff88-dev.md) — Converte um vídeo bruto vertical num reel/TikTok produzido com o estilo de ARCKHÉ AITDS — corta repetições/silêncios/erros, propõe um tratament… · `inventariado`
 - [remotion-best-practices](remotion-best-practices.md) — Best practices for Remotion - Video creation in React · `inventariado`
 - [remotion-to-hyperframes](remotion-to-hyperframes.md) — Port an existing Remotion (React) composition's source to HyperFrames HTML. Use ONLY on an explicit ask to port/convert/migrate/translate a… · `inventariado`
 - [remotion-best-practices](remotion.md) — Best practices for Remotion - Video creation in React · `inventariado`
-- [revisar-curso](revisar-curso.md) — Audita e corrige paginas HTML de cursos no formato ARCKHé AI.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou v… · `inventariado`
-- [roteirista-arckhe](roteirista-arckhe.md) — Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHé AI.TDS (gancho nos 3 primeiros s… · `inventariado`
+- [revisar-curso](revisar-curso.md) — Audita e corrige paginas HTML de cursos no formato ARCKHÉ AI.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou v… · `inventariado`
+- [roteirista-arckhe](roteirista-arckhe.md) — Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros s… · `inventariado`
 - [roteiro](roteiro.md) — Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato arckhefilme.historia/v1), com promes… · `inventariado`
 - [scroll-film-studio](scroll-film-studio.md) — Scroll-film website — the whole page is one continuous carckhetic shot that plays as the visitor scrolls (pure-code GSAP, or footage from an… · `inventariado`
 - [seedance-loop-prompt](seedance-loop-prompt.md) — Use when generating a Seedance 2 video prompt for a seamless looping background video. Trigger when the user describes a product, scene, or… · `inventariado`
@@ -117,6 +117,6 @@ Gerado por `tools/inventario.py`. Estágio de migração entre crases.
 - [videoanima](videoanima.md) — História → filme animado vertical COM DIREçãO: escreve a decupagem plano a plano, mostra o custo, e só então gera imagens e clipes (provedo… · `inventariado`
 - [videoprodutor](videoprodutor.md) — O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16,… · `inventariado`
 - [videos-agnes](videos-agnes.md) — História/conto → filme animado narrado em PT-BR via Agnes AI (US$ 0), entregue no Telegram do openpcbot. Caminho simples e direto. Se pedir… · `inventariado`
-- [videos-cursos-arckhe](videos-cursos-arckhe.md) — Gera os vídeos de um curso ARCKHé AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa… · `inventariado`
+- [videos-cursos-arckhe](videos-cursos-arckhe.md) — Gera os vídeos de um curso ARCKHÉ AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por trilha, e/ou uma aula completa… · `inventariado`
 - [web-artifacts-builder](web-artifacts-builder.md) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS… · `inventariado`
 - [website-intelligence](website-intelligence.md) — Research-driven competitive intelligence engine for websites. Scrapes a client's existing site, analyzes their top 5 competitors, produces… · `inventariado`

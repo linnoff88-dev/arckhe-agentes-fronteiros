@@ -61,7 +61,7 @@ Walkthrough narrado de uma aplicação web a partir do link: navega o app de ver
 | Tarefa | Walkthrough narrado de uma aplicação web a partir do link: navega o app de verdade, captura as telas reais e monta o vídeo com moldura de navegador, cursor ani… |
 | Entradas (gatilhos) | — (extrair manualmente) |
 | Ferramentas citadas | agent-browser, ffmpeg, flux, hyperframes, node, playwright, tts |
-| Processo (cabeçalhos) | Vídeo Demonstrativo (HyperFrames + captura de tela) → Princípio que rege tudo: capturar antes, animar depois → Pré-requisitos (já nesta máquina) → Fluxo (sempre nesta ordem) → Regras de ouro (não-negociáveis) → Limites conhecidos (seja honesto com o usuário) → CTA ARCKHé AI.CLUB (cena final padrão) |
+| Processo (cabeçalhos) | Vídeo Demonstrativo (HyperFrames + captura de tela) → Princípio que rege tudo: capturar antes, animar depois → Pré-requisitos (já nesta máquina) → Fluxo (sempre nesta ordem) → Regras de ouro (não-negociáveis) → Limites conhecidos (seja honesto com o usuário) → CTA ARCKHÉ AI.CLUB (cena final padrão) |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: assets, references, scripts · SKILL.md com 7,849 chars |

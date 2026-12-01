@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: atualiza-portal
-description: 'Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHé AI — portal (linnoff88-dev.github.io), arckhebuscas e catálogo PRO — com commit e push nos 3 repos. Gatilho: "coloca/publica/adiciona no portal",
+description: 'Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHÉ AI — portal (https://linnoff88-dev.github.io/arckhe-agentes-fronteiros), arckhebuscas e catálogo PRO — com commit e push nos 3 repos. Gatilho: "coloca/publica/adiciona no portal",
   ou a URL do item.'
 resource: file:///home/nmaldaner/.claude/skills/atualiza-portal/SKILL.md
 tags:
@@ -47,13 +47,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHé AI — portal (linnoff88-dev.github.io), arckhebuscas e catálogo PRO — com commit e push nos 3 repos. Gatilho: "coloca/publica/adiciona no portal", ou a URL do item.
+Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHÉ AI — portal (https://linnoff88-dev.github.io/arckhe-agentes-fronteiros), arckhebuscas e catálogo PRO — com commit e push nos 3 repos. Gatilho: "coloca/publica/adiciona no portal", ou a URL do item.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHé AI — portal (linnoff88-dev.github.io), arckhebuscas e catálogo PRO — com commit e push nos 3 repos. Gatilho: "c… |
+| Tarefa | Publica curso ou projeto (URL github.io) nas 3 superfícies ARCKHÉ AI — portal (https://linnoff88-dev.github.io/arckhe-agentes-fronteiros), arckhebuscas e catálogo PRO — com commit e push nos 3 repos. Gatilho: "c… |
 | Entradas (gatilhos) | coloca/publica/adiciona no portal |
 | Ferramentas citadas | flux, github, node, supabase, telegram, vercel |
 | Processo (cabeçalhos) | atualiza-portal → O que a home ainda mostra (mudança de 2026-08-01) → Por que 3 repos → Caminhos fixos → Os arrays: curso em `courses.ts`, projeto em `Portal.tsx` → Shapes (dos próprios arquivos) → Trilhas (cursos) → Procedimento → 0. Garantir a URL de destino — gerar o guia se faltar (projeto sem guia) → 1. Extrair os metadados da URL |
