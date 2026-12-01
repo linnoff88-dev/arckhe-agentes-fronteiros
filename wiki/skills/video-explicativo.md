@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: video-explicativo
-description: Cria vídeos explicativos completos em PT-BR (HTML→MP4 via HyperFrames) a partir de um assunto — roteiro, narração TTS local, cenas animadas dark premium, captions e CTA do ARCKHÉ AI.CLUB, nos formatos
+description: Cria vídeos explicativos completos em PT-BR (HTML→MP4 via HyperFrames) a partir de um assunto — roteiro, narração TTS local, cenas animadas dark premium, captions e CTA do ARCKHÉ AI, nos formatos
   16:9 (YouTube) e 9:16…
 resource: file:///home/nmaldaner/.claude/skills/video-explicativo/SKILL.md
 tags:
@@ -59,7 +59,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Cria vídeos explicativos completos em PT-BR (HTML→MP4 via HyperFrames) a partir de um assunto — roteiro, narração TTS local, cenas animadas dark premium, captions e CTA do ARCKHÉ AI.CLUB, nos formatos 16:9 (YouTube) e 9:16 (Shorts/Reels). Use quando o usuário pedir para "fazer um vídeo", "vídeo explicativo", "vídeo sobre X", "vídeo pra Shorts/Reels", "mini tutorial em vídeo", "vídeo do ARCKHÉ AI", ou quando der um assunto e quiser um vídeo narrado pronto. Cobre roteiro, locução, animação, render e a CTA final.
+Cria vídeos explicativos completos em PT-BR (HTML→MP4 via HyperFrames) a partir de um assunto — roteiro, narração TTS local, cenas animadas dark premium, captions e CTA do ARCKHÉ AI, nos formatos 16:9 (YouTube) e 9:16 (Shorts/Reels). Use quando o usuário pedir para "fazer um vídeo", "vídeo explicativo", "vídeo sobre X", "vídeo pra Shorts/Reels", "mini tutorial em vídeo", "vídeo do ARCKHÉ AI", ou quando der um assunto e quiser um vídeo narrado pronto. Cobre roteiro, locução, animação, render e a CTA final.
 
 ## Mapa (etapa 1 do plano)
 
@@ -68,7 +68,7 @@ Cria vídeos explicativos completos em PT-BR (HTML→MP4 via HyperFrames) a part
 | Tarefa | Cria vídeos explicativos completos em PT-BR (HTML→MP4 via HyperFrames) a partir de um assunto — roteiro, narração TTS local, cenas animadas dark premium, capti… |
 | Entradas (gatilhos) | fazer um vídeo, vídeo explicativo, vídeo sobre X, vídeo pra Shorts/Reels, mini tutorial em vídeo, vídeo do ARCKHÉ AI |
 | Ferramentas citadas | chatterbox, ffmpeg, flux, github, heygen, hyperframes, arckhevox, node, python, tts |
-| Processo (cabeçalhos) | Vídeo Explicativo (HyperFrames) → Pré-requisitos (já instalados nesta máquina) → Plano de cenas (quantas cenas?) → Variações (quando pedem "me dá 2/3 versões") → Fluxo (sempre nesta ordem) → Regras de ouro (não-negociáveis) → Identidade visual (house style) → CTA ARCKHÉ AI.CLUB (cena final padrão) |
+| Processo (cabeçalhos) | Vídeo Explicativo (HyperFrames) → Pré-requisitos (já instalados nesta máquina) → Plano de cenas (quantas cenas?) → Variações (quando pedem "me dá 2/3 versões") → Fluxo (sempre nesta ordem) → Regras de ouro (não-negociáveis) → Identidade visual (house style) → CTA ARCKHÉ AI (cena final padrão) |
 | Saída | _preencher no mapeamento_ |
 | Validação | _preencher no mapeamento_ |
 | Progressive disclosure | subpastas: references, scripts · SKILL.md com 14,727 chars |

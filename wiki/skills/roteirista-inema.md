@@ -41,7 +41,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros segundos, uma tese por vídeo, gatilhos psicológicos calibrados, regras de CTA do ARCKHÉ AI.CLUB). Use esta skill sempre que o usuário enviar uma ideia de conteúdo, um rascunho de fala, um tema, um desabafo sobre o mercado, ou pedir "organiza isso", "faz um roteiro", "transforma em vídeo" — mesmo que a ideia venha desorganizada, ditada por voz ou misturando vários assuntos.
+Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros segundos, uma tese por vídeo, gatilhos psicológicos calibrados, regras de CTA do ARCKHÉ AI). Use esta skill sempre que o usuário enviar uma ideia de conteúdo, um rascunho de fala, um tema, um desabafo sobre o mercado, ou pedir "organiza isso", "faz um roteiro", "transforma em vídeo" — mesmo que a ideia venha desorganizada, ditada por voz ou misturando vários assuntos.
 
 ## Mapa (etapa 1 do plano)
 

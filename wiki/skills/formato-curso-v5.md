@@ -43,7 +43,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-curso ARCKHÉ AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLICO ADULTO 40+ LEIGO, ocupado e profissional: promessa + tempo em toda aula, prática multi-modo SEM terminal (prompt/tarefa/análise/código), linguagem sem jargão de plataforma, quadros escaneáveis, metáforas do mundo real e painel de jornada com progresso em capacidade. Use SEMPRE que o usuário pedir curso para leigos, curso 40+, curso ARCKHÉ AI.PRO, "formato de curso v5", curso sem vídeo para profissionais ocupados, curso de IA/automação/marketing para não técnicos, ou mencionar promessa/prática profissional/fundamento×ferramenta. NãO use para curso técnico/dev com prática de código como centro — para esses, use a formato-curso-v4 (as duas coexistem).
+curso ARCKHÉ AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLICO ADULTO 40+ LEIGO, ocupado e profissional: promessa + tempo em toda aula, prática multi-modo SEM terminal (prompt/tarefa/análise/código), linguagem sem jargão de plataforma, quadros escaneáveis, metáforas do mundo real e painel de jornada com progresso em capacidade. Use SEMPRE que o usuário pedir curso para leigos, curso 40+, curso ARCKHÉ AI, "formato de curso v5", curso sem vídeo para profissionais ocupados, curso de IA/automação/marketing para não técnicos, ou mencionar promessa/prática profissional/fundamento×ferramenta. NãO use para curso técnico/dev com prática de código como centro — para esses, use a formato-curso-v4 (as duas coexistem).
 
 ## Mapa (etapa 1 do plano)
 

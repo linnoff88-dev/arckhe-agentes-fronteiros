@@ -38,11 +38,11 @@ Gerado por `tools/inventario.py`. Estágio de migração entre crases.
 - [figma](figma.md) — Import Figma content into a HyperFrames composition — rendered assets, brand tokens, components, storyboard sections → reconstructed motion… · `inventariado`
 - [filme](filme.md) — historia.json (do skill roteiro) vira FILME narrado em parallax 2.5D no pixflow — camera por emocao, musica e SFX, sem IA de video. Gatilho… · `inventariado`
 - [forja-reel](forja-reel.md) — META-SKILL: entrevista você sobre estilo e identidade e gera A SUA própria skill "/reel-edita", com motor de corte e ritmo testado por dent… · `inventariado`
-- [formato-curso-v2](formato-curso-v2.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHÉ AI.CLUB COM camada de aprendizagem por cima — progresso/marcar… · `mapeado`
+- [formato-curso-v2](formato-curso-v2.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHÉ AI COM camada de aprendizagem por cima — progresso/marcar… · `mapeado`
 - [formato-curso-v3](formato-curso-v3.md) — curso ARCKHÉ AI v3 — pagina de LEITURA editorial, papel quente + serif + 1 acento azul-ardosia, profundidade na MARGEM via sidenotes, camada de… · `inventariado`
 - [formato-curso-v4](formato-curso-v4.md) — curso ARCKHÉ AI v4 — PáGINA ÚNICA (trilha + aulas como views, roteamento por hash), dark editorial COM movimento (cold-open que fisga + corpo d… · `inventariado`
 - [formato-curso-v5](formato-curso-v5.md) — curso ARCKHÉ AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLICO ADULTO 40+ LEIGO, ocupado e… · `mapeado`
-- [formato-curso](formato-curso.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHÉ AI.CLUB. Use esta skill SEMPRE que o usuario pedir para criar,… · `inventariado`
+- [formato-curso](formato-curso.md) — Template e padroes de design para criar paginas HTML de cursos no formato ARCKHÉ AI. Use esta skill SEMPRE que o usuario pedir para criar,… · `inventariado`
 - [fs-seis-chapeus](fs-seis-chapeus.md) — Análise estruturada pelos Seis Chapéus de De Bono com sistema anti-âncora integrado e isolamento estrito entre fases. Use SEMPRE que o usuá… · `inventariado`
 - [general-video](general-video.md) — Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or… · `inventariado`
 - [generate](generate.md) — Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, paga só quando o local não dá co… · `inventariado`
@@ -97,7 +97,7 @@ Gerado por `tools/inventario.py`. Estágio de migração entre crases.
 - [remotion-best-practices](remotion-best-practices.md) — Best practices for Remotion - Video creation in React · `inventariado`
 - [remotion-to-hyperframes](remotion-to-hyperframes.md) — Port an existing Remotion (React) composition's source to HyperFrames HTML. Use ONLY on an explicit ask to port/convert/migrate/translate a… · `inventariado`
 - [remotion-best-practices](remotion.md) — Best practices for Remotion - Video creation in React · `inventariado`
-- [revisar-curso](revisar-curso.md) — Audita e corrige paginas HTML de cursos no formato ARCKHÉ AI.CLUB. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou v… · `inventariado`
+- [revisar-curso](revisar-curso.md) — Audita e corrige paginas HTML de cursos no formato ARCKHÉ AI. Use esta skill SEMPRE que o usuario pedir para revisar, auditar, checar ou v… · `inventariado`
 - [roteirista-arckhe](roteirista-arckhe.md) — Transforma qualquer ideia bruta do Nei em roteiro de Reels/Shorts pronto para gravar, seguindo o método ARCKHÉ AI.TDS (gancho nos 3 primeiros s… · `inventariado`
 - [roteiro](roteiro.md) — Assunto ou historia bruta vira ROTEIRO estruturado para retencao (historia.md + historia.json, contrato arckhefilme.historia/v1), com promes… · `inventariado`
 - [scroll-film-studio](scroll-film-studio.md) — Scroll-film website — the whole page is one continuous carckhetic shot that plays as the visitor scrolls (pure-code GSAP, or footage from an… · `inventariado`

@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: videoprodutor
-description: O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHÉ AI.CLUB, tudo local. Use quando o
+description: O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHÉ AI, tudo local. Use quando o
   usuário der um link/assunto/f…
 resource: file:///home/nmaldaner/.claude/skills/videoprodutor/SKILL.md
 tags:
@@ -55,7 +55,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHÉ AI.CLUB, tudo local. Use quando o usuário der um link/assunto/fonte e quiser o VíDEO PROFISSIONAL completo (propaganda ou explicativo) saindo de uma vez — não só roteiro, não só imagem, não só prompt. Acione para "produz o vídeo", "do link ao vídeo", "vídeo profissional disso", "monta o vídeo inteiro", "fábrica de vídeo".
+O Produtor — orquestra link/assunto → vídeo profissional ponta a ponta (plano, direção, imagem/SVG, voz, render em 3 camadas), 16:9 e 9:16, dark premium ARCKHÉ AI, tudo local. Use quando o usuário der um link/assunto/fonte e quiser o VíDEO PROFISSIONAL completo (propaganda ou explicativo) saindo de uma vez — não só roteiro, não só imagem, não só prompt. Acione para "produz o vídeo", "do link ao vídeo", "vídeo profissional disso", "monta o vídeo inteiro", "fábrica de vídeo".
 
 ## Mapa (etapa 1 do plano)
 
