@@ -25,7 +25,7 @@ input:
   tema: opcional
   publico: opcional
   duracao: default 30-60s
-  cta: default ARCKHÉ AI.CLUB
+  cta: default ARCKHÉ AI
 
 output:
   formato: mp4
