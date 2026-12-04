@@ -61,8 +61,8 @@ Trust tier derivada de `verified`: sem `verified` = não verificado · `by` de p
 
 1. **Ingerir**: salvar fonte em `raw/` com data. Não resumir dentro do raw.
 2. **Consolidar**: para cada entidade citada, criar/atualizar conceito. Fatos vêm com link pra fonte. Fato que mudou vira "Superado" (não apagar). Preencher `sources`, `generated`.
-3. **Ligar**: preencher `related` com IDs de conceito; links no corpo como `[texto](../pasta/conceito.md)`.
-4. **Indexar**: regerar `index.md` da pasta (uma linha por conceito: `- [title](arquivo.md) — description`).
+3. **Ligar**: preencher `related` com IDs de conceito; links no corpo como `[texto](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/)`.
+4. **Indexar**: regerar `index.md` da pasta (uma linha por conceito: `- [title](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) — description`).
 5. **Registrar**: linha em `log.md` no topo: `| data | ator | ação | conceitos |`.
 6. **Lint**: `python3 tools/wiki_lint.py` — falha se faltar `type`, link relativo quebrado, ou `index.md`/`log.md` com frontmatter de conceito.
 

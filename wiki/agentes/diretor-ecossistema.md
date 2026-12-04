@@ -31,7 +31,7 @@ migracao:
 
 ## Descrição
 
-Roteador de decisão do ecossistema de vídeo do usuário. Use SEMPRE que houver dúvida sobre QUAL ferramenta usar para um pedido de vídeo/imagem/prompt entre: pixflow (render código aberto, sem IA), mdd (direção+storyboard p/ geradores IA como Seedance/Kling/Veo), video-plan-editor (plano de vídeo viral/beat sheet), promptprof (refino de prompt carckhetográfico). Acione quando o usuário pedir um vídeo/filme e não estiver claro o caminho, quando pedir 'qual usar', 'qual a melhor ferramenta', 'como faço esse vídeo', ou quando o pedido misturar estratégia + direção + render. Retorna a decisão (qual ferramenta, em que ordem) com justificativa.
+Roteador de decisão do ecossistema de vídeo do usuário. Use SEMPRE que houver dúvida sobre QUAL ferramenta usar para um pedido de vídeo/imagem/prompt entre: pixflow (render código aberto, sem IA), mdd (direção+storyboard p/ geradores IA como Seedance/Kling/Veo), video-plan-editor (plano de vídeo viral/beat sheet), promptprof (refino de prompt cinematográfico). Acione quando o usuário pedir um vídeo/filme e não estiver claro o caminho, quando pedir 'qual usar', 'qual a melhor ferramenta', 'como faço esse vídeo', ou quando o pedido misturar estratégia + direção + render. Retorna a decisão (qual ferramenta, em que ordem) com justificativa.
 
 ## Mapa
 

@@ -81,7 +81,7 @@ Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, 
 
 ## Cluster
 
-[arckheref](../clusters/arckheref.md)
+[arckheref](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/)
 
 ## Notas de migração
 

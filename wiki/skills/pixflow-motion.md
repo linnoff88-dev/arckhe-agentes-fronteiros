@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: pixflow-motion
-description: 'Imagens estáticas viram filme carckhetográfico — parallax 2.5D real, movimentos de câmera e grain/LUT/bloom — em código aberto, SEM gerador de vídeo por IA. Gatilho: "dar movimento a uma foto",
+description: 'Imagens estáticas viram filme cinematográfico — parallax 2.5D real, movimentos de câmera e grain/LUT/bloom — em código aberto, SEM gerador de vídeo por IA. Gatilho: "dar movimento a uma foto",
   "vídeo determinístico/sem…'
 resource: file:///home/nmaldaner/.claude/skills/pixflow-motion/SKILL.md
 tags:
@@ -59,13 +59,13 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Imagens estáticas viram filme carckhetográfico — parallax 2.5D real, movimentos de câmera e grain/LUT/bloom — em código aberto, SEM gerador de vídeo por IA. Gatilho: "dar movimento a uma foto", "vídeo determinístico/sem IA". Consome um movie spec YAML.
+Imagens estáticas viram filme cinematográfico — parallax 2.5D real, movimentos de câmera e grain/LUT/bloom — em código aberto, SEM gerador de vídeo por IA. Gatilho: "dar movimento a uma foto", "vídeo determinístico/sem IA". Consome um movie spec YAML.
 
 ## Mapa (etapa 1 do plano)
 
 | Campo | Valor |
 |---|---|
-| Tarefa | Imagens estáticas viram filme carckhetográfico — parallax 2.5D real, movimentos de câmera e grain/LUT/bloom — em código aberto, SEM gerador de vídeo por IA. Gat… |
+| Tarefa | Imagens estáticas viram filme cinematográfico — parallax 2.5D real, movimentos de câmera e grain/LUT/bloom — em código aberto, SEM gerador de vídeo por IA. Gat… |
 | Entradas (gatilhos) | dar movimento a uma foto, vídeo determinístico/sem IA |
 | Ferramentas citadas | ffmpeg, flux, kling, node, pixflow, playwright, remotion |
 | Processo (cabeçalhos) | pixflow-motion → Quando usar → Pré-requisitos (uma vez) → Fluxo de uso → Comandos → Movie spec (resumo) → Arquitetura → Estado (MVP) |

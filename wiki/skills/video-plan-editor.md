@@ -1,7 +1,7 @@
 ---
 type: Skill
 title: video-plan-editor
-description: Cria um plano profissional de vídeo de ALTA PERFORMANCE a partir de um assunto ou link, usando uma base de conhecimento (estratégia viral + linguagem de câmera + prompting carckhetográfico +
+description: Cria um plano profissional de vídeo de ALTA PERFORMANCE a partir de um assunto ou link, usando uma base de conhecimento (estratégia viral + linguagem de câmera + prompting cinematográfico +
   motion graphics premium). Det…
 resource: file:///home/nmaldaner/.claude/skills/video-plan-editor/SKILL.md
 tags:
@@ -51,7 +51,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Cria um plano profissional de vídeo de ALTA PERFORMANCE a partir de um assunto ou link, usando uma base de conhecimento (estratégia viral + linguagem de câmera + prompting carckhetográfico + motion graphics premium). Detecta o input, define a estratégia, escolhe preset e emite plano-edicao.json + RESUMO.md. Render opcional via motion graphics (HyperFrames) + b-roll flux2-klein. Use quando o usuário der um assunto/link e pedir "plano de vídeo", "plano de edição", "editar vídeo", "clipe", "corte para Reels/TikTok", "vídeo promocional/de vendas/viral", ou um vídeo de alta performance.
+Cria um plano profissional de vídeo de ALTA PERFORMANCE a partir de um assunto ou link, usando uma base de conhecimento (estratégia viral + linguagem de câmera + prompting cinematográfico + motion graphics premium). Detecta o input, define a estratégia, escolhe preset e emite plano-edicao.json + RESUMO.md. Render opcional via motion graphics (HyperFrames) + b-roll flux2-klein. Use quando o usuário der um assunto/link e pedir "plano de vídeo", "plano de edição", "editar vídeo", "clipe", "corte para Reels/TikTok", "vídeo promocional/de vendas/viral", ou um vídeo de alta performance.
 
 ## Mapa (etapa 1 do plano)
 

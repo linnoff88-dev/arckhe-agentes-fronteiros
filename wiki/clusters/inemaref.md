@@ -29,10 +29,10 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 
 | Skill | Descrição | Scripts | Ferramentas |
 |---|---|---|---|
-| [arckheref-folder](../skills/arckheref-folder.md) | Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (pessoa real) ou de um TEXTO (… | 18 | flux, python |
-| [arckheref-motioncomic](../skills/arckheref-motioncomic.md) | Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante… | 17 | ffmpeg, flux, arckhevox, pixflow, python |
-| [arckheref-quadrinho](../skills/arckheref-quadrinho.md) | Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, da referencia.json de um pers… | 7 | flux, python |
-| [arckheref-serie](../skills/arckheref-serie.md) | Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, protagonista com folder, elenco,… | 23 | ffmpeg, arckhevox, pixflow, python, tts |
+| [arckheref-folder](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) | Cria a FICHA DE REFERENCIA (model sheet) de um personagem a partir de uma FOTO (pessoa real) ou de um TEXTO (… | 18 | flux, python |
+| [arckheref-motioncomic](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) | Transforma uma HISTORIA em quadros num VIDEO de motion comic (16:9) — a camera da ZOOM em cada quadro durante… | 17 | ffmpeg, flux, arckhevox, pixflow, python |
+| [arckheref-quadrinho](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) | Monta uma PAGINA de quadrinho/manga a partir de uma HISTORIA (e, opcionalmente, da referencia.json de um pers… | 7 | flux, python |
+| [arckheref-serie](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) | Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, protagonista com folder, elenco,… | 23 | ffmpeg, arckhevox, pixflow, python, tts |
 
 ## Repetição detectada (etapa 4 — candidatas a `agent/tools/`)
 

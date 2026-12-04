@@ -44,7 +44,7 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | [formato-curso-v4](../skills/formato-curso-v4.md) | curso ARCKHÉ AI v4 — PáGINA ÚNICA (trilha + aulas como views, roteamento por hash), dark editorial COM movimento… | 1 | github, node |
 | [formato-curso-v5](../skills/formato-curso-v5.md) | curso ARCKHÉ AI v5 — página única (trilha + até 9 aulas), dark editorial com motor de retenção, feito para PÚBLIC… | 1 | node |
 | [revisar-curso](../skills/revisar-curso.md) | Audita e corrige paginas HTML de cursos no formato ARCKHÉ AI. Use esta skill SEMPRE que o usuario pedir para… | 0 | flux |
-| [videos-cursos-arckhe](../skills/videos-cursos-arckhe.md) | Gera os vídeos de um curso ARCKHÉ AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por… | 7 | chatterbox, ffmpeg, flux, github, hyperframes |
+| [videos-cursos-arckhe](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) | Gera os vídeos de um curso ARCKHÉ AI a partir do site do curso, em 3 partes selecionáveis: landing, um vídeo por… | 7 | chatterbox, ffmpeg, flux, github, hyperframes |
 
 ## Repetição detectada (etapa 4 — candidatas a `agent/tools/`)
 

@@ -39,7 +39,7 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 |---|---|---|---|
 | [algorithmic-art](../skills/algorithmic-art.md) | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this w… | 1 | node, whisper |
 | [brand-guidelines](../skills/brand-guidelines.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having… | 0 | python |
-| [capa-arckhe](../skills/capa-arckhe.md) | Gera a capa oficial ARCKHÉ AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca —… | 2 | flux, node, playwright, vercel |
+| [capa-arckhe](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) | Gera a capa oficial ARCKHÉ AI (1280x720) de um repo de curso ou projeto — imagem por IA + faixa de título/marca —… | 2 | flux, node, playwright, vercel |
 | [design-dna](../skills/design-dna.md) | Codifica UM design bonito (site, poster, carrossel, deck, motion, HQ) numa skill permanente — mede o original… | 1 |  |
 | [generate](../skills/generate.md) | Gera imagem ou vídeo a partir de um prompt, roteando para a rota mais barata capaz (local/grátis primeiro, pa… | 2 | flux, gemini, kling, pixflow, python |
 | [imagens-agnes](../skills/imagens-agnes.md) | Gera IMAGENS avulsas com a API Agnes AI (agnes-image-2.1-flash) a custo US$ 0, com todos os parâmetros e arma… | 0 | python |

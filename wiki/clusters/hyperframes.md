@@ -70,7 +70,7 @@ Skills que respondem à mesma intenção. Quanto maior o cluster, maior o ganho 
 | [remotion](../skills/remotion.md) | Best practices for Remotion - Video creation in React | 0 | node, remotion |
 | [remotion-best-practices](../skills/remotion-best-practices.md) | Best practices for Remotion - Video creation in React | 0 | ffmpeg, node, remotion, tts |
 | [remotion-to-hyperframes](../skills/remotion-to-hyperframes.md) | Port an existing Remotion (React) composition's source to HyperFrames HTML. Use ONLY on an explicit ask to po… | 13 | github, heygen, hyperframes, remotion |
-| [scroll-film-studio](../skills/scroll-film-studio.md) | Scroll-film website — the whole page is one continuous carckhetic shot that plays as the visitor scrolls (pure… | 4 | ffmpeg, gemini, seedance, veo, vercel |
+| [scroll-film-studio](../skills/scroll-film-studio.md) | Scroll-film website — the whole page is one continuous cinematic shot that plays as the visitor scrolls (pure… | 4 | ffmpeg, gemini, seedance, veo, vercel |
 | [slideshow](../skills/slideshow.md) | Author a HyperFrames slideshow — a presentation, pitch deck, or interactive deck with discrete slides, fragme… | 0 | hyperframes, mcp, node, tts |
 
 ## Repetição detectada (etapa 4 — candidatas a `agent/tools/`)

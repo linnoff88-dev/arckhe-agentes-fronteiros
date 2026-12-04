@@ -115,7 +115,7 @@ Cria uma SERIE completa a partir de um ASSUNTO — escreve a BIBLIA (premissa, p
 
 ## Cluster
 
-[arckheref](../clusters/arckheref.md)
+[arckheref](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/)
 
 ## Notas de migração
 

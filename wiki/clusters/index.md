@@ -11,7 +11,7 @@ Skills que disputam a mesma intenção (etapa 1 → decidir consolidação).
 - [Ferramentas de desenvolvimento / skills / MCP](dev-tooling.md) — 12 skills disputam a intenção “Ferramentas de desenvolvimento / skills / MCP”.
 - [HyperFrames (motor HTML→MP4)](hyperframes.md) — 17 skills disputam a intenção “HyperFrames (motor HTML→MP4)”.
 - [Geração/edição de imagens](imagens.md) — 8 skills disputam a intenção “Geração/edição de imagens”.
-- [Séries / HQ / referências de personagem](arckheref.md) — 4 skills disputam a intenção “Séries / HQ / referências de personagem”.
+- [Séries / HQ / referências de personagem](https://linnoff88-dev.github.io/arckhe-agentes-fronteiros/) — 4 skills disputam a intenção “Séries / HQ / referências de personagem”.
 - [Making-of / simulações](making-of.md) — 2 skills disputam a intenção “Making-of / simulações”.
 - [Pesquisa / navegação / extração web](pesquisa-web.md) — 6 skills disputam a intenção “Pesquisa / navegação / extração web”.
 - [Pixflow (imagens → filme sem IA de vídeo)](pixflow.md) — 5 skills disputam a intenção “Pixflow (imagens → filme sem IA de vídeo)”.

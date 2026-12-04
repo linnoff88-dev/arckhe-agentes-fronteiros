@@ -44,7 +44,7 @@ migracao:
 
 ## Descrição (do SKILL.md)
 
-Use when generating a Seedance 2 video prompt for a seamless looping background video. Trigger when the user describes a product, scene, or concept for a website background loop, mentions Seedance, asks for a looping video prompt, background video, or provides a product with headlines for a carckhetic background. Also trigger on phrases like "loop video", "website background video", "product loop", "endless loop video", or any visual concept intended for continuous playback on a webpage.
+Use when generating a Seedance 2 video prompt for a seamless looping background video. Trigger when the user describes a product, scene, or concept for a website background loop, mentions Seedance, asks for a looping video prompt, background video, or provides a product with headlines for a cinematic background. Also trigger on phrases like "loop video", "website background video", "product loop", "endless loop video", or any visual concept intended for continuous playback on a webpage.
 
 ## Mapa (etapa 1 do plano)
 
